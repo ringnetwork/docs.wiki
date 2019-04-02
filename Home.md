@@ -36,7 +36,7 @@ To build and try out Grin, see the [Build Doc](https://github.com/ringnetwork/ri
 Come by the gitter chat channels and talk to us!
 * [Dev chat](https://gitter.im/ringnetwork_community/dev)
 * [General discussion chat](https://gitter.im/ringnetwork_community/Lobby)
-* [Support chat](https://gitter.im/grin_community/support)
+* [Support chat](https://gitter.im/ringnetwork_community/support)
 
 Check out our website, forum, and the mailing list:
 * [Website](https://ringnetwork.org)
