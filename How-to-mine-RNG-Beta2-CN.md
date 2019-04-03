@@ -4,6 +4,10 @@
 * A relatively recent CPU
 * A public network IP or reachable URL
 
+## 推荐配置
+* 普通配置：2核8G，200G硬盘，云主机
+* 最低配置：2核2G，100G硬盘，云主机
+
 # 环境配置
 ## Ubuntu 18.04
 ### 安装 Node.js
@@ -136,7 +140,13 @@ console.log('finished witness conf');
 ```
 npm install
 ```
-此步骤会执行大约5到10分钟
+此步骤会执行大约5到20分钟，视网络情况
 
 # SuperNode启动
-## 
+```
+# ./trustnote_pow_supernode
+
+node start.js
+```
+- 首次启动SuperNode时，要求设定*设备名称*和*私钥密码*，按回车键选择默认即可。
+- 
