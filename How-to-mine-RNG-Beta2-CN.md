@@ -42,8 +42,8 @@ sudo apt-get install sqlite3
 https://github.com/trustnote/trustnote-pow-supernode
 
 ### 安装钱包
-安装钱包的目的可以将押金安全地址和Coinbase地址指定到钱包地址，方便观察挖矿收益，也可确保SuperNode资金安全。
-1. 访问 [https://github.com/trustnote/trustnote-pow-wallet/releases](https://github.com/trustnote/trustnote-pow-wallet/releases)，下载钱包。
+安装钱包的目的可以将押金安全地址和Coinbase地址指定到钱包地址，方便观察挖矿收益，也可确保SuperNode资金安全
+1. 访问 [https://github.com/trustnote/trustnote-pow-wallet/releases](https://github.com/trustnote/trustnote-pow-wallet/releases)，下载钱包
    - 目前仅提供Windows钱包。**注意：钱包首次启动时，请选择全账本模式，否则交易无法确认**
 2. 按照钱包提示操作，保存助记词，记录*设备地址*和*钱包地址*。
    - 设备地址获取方法：进入钱包主页面 -> 点击右下角的“钱包” -> 点击钱包页面右上角，进入“设置”页面 -> 在“设置”页面中可获得设备地址
@@ -147,6 +147,31 @@ npm install
 
 node start.js
 ```
+启动成功后，可以获得SuperNote地址，如：
+```
+...
+Wed Apr 03 2019 16:00:35 GMT+0800 (CST): To release the terminal, type Ctrl-Z, then 'bg'
+Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY
+...
+```
+这个地址将用于接收少量token，用于创建押金合约
+
+# 给SuperNode地址打币
 
 # 创建押金合约
- 
+等待SuperNode接收token，约10秒钟。然后，保持SuperNode处于运行状态，用新终端连接到SuperNode，并执行以下命令：
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[1000000] }' http://127.0.0.1:6553
+```
+其中，1000000为打入押金合约的金额，该值不能为0，也不能大于给SuperNode地址打币的金额。
+
+若押金合约创建成功，会返回如下格式的内容：
+```
+{"jsonrpc":"2.0","result":"W3MMU32YURN6XISK5YADI4QQXKRH5INK","id":1}
+```
+其中，"W3MMU32YURN6XISK5YADI4QQXKRH5INK"是该SuperNode的押金合约地址。
+
+押金合约成功创建后，SuperNode会在账本同步结束后启动挖矿程序。
+
+# 向SuperNode押金合约支付更多的Token
+如果希望降低SuperNode的挖矿难度，可以向其押金合约支付Token。
