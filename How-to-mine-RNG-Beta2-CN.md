@@ -53,8 +53,32 @@ cd ./trustnote-pow-supernode
 ```
 2. 编辑conf.js
    - 将*设备地址*赋值到*exports.safe_device_address*
-     - 参考命令：sed -i "s#exports.safe_device_address.*#exports.safe_device_address = 你的设备地址 #g" ./conf.js
+     - 参考命令：
+```
+sed -i "s#exports.safe_device_address.*#exports.safe_device_address = 你的设备地址 #g" ./conf.js
+```
    - 将*钱包地址*赋值到*exports.safe_address*
-     - 参考命令：sed -i "s#exports.safe_address.*#exports.safe_address 你的钱包地址 #g" ./conf.js
+     - 参考命令：
+```
+sed -i "s#exports.safe_address.*#exports.safe_address = 你的钱包地址 #g" ./conf.js
+```
    - 将*钱包地址*赋值到*exports.coinbase_address*
-     - 参考命令：sed -i "s#exports.coinbase_address.*#exports.coinbase_address 你的钱包地址 #g" ./conf.js
+     - 参考命令：
+```
+sed -i "s#exports.coinbase_address.*#exports.coinbase_address = 你的钱包地址 #g" ./conf.js
+```
+
+3. 确认修改结果
+```
+cat ./conf.js
+```
+查看文件是否修改成功
+
+### 安装依赖包
+```
+npm install
+```
+此步骤会执行大约5到10分钟
+
+# SuperNode启动
+## 
