@@ -189,4 +189,4 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 押金合约成功创建后，SuperNode会在账本同步结束后启动挖矿程序。
 
 # 向SuperNode押金合约支付更多的Token
-如果希望降低SuperNode的挖矿难度，可以向其押金合约支付Token。
+如果希望降低SuperNode的挖矿难度，可以向其押金合约支付更多Token。
