@@ -2,7 +2,7 @@
 
 * [How to run a Ring Network node](how-to-run-a-ringnetwork-node)
 * [How to use the Ring Network wallet](how-to-use-the-ringnetwork-wallet)
-* [How to mine RNG](how-to-mine-rng)
+* [How to mine RNG](how-to-mine-rng-cn)
 
 ## More In-Depth Information
 
