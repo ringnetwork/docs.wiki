@@ -1,8 +1,8 @@
 # Prerequisites
 
-* Linux, MacOS 或者 Windows
-* 主流CPU A relatively recent CPU
-* 公网IP或可访问地址 A public network IP or reachable URL
+* Linux, MacOS or Windows
+* A relatively recent CPU
+* A public network IP or reachable URL
 
 # 环境配置
 ## Ubuntu 18.04
