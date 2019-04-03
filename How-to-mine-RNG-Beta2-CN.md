@@ -1,8 +1,8 @@
-# SuperNode硬件配置
+# 硬件配置
 * 推荐配置：4核8G，200G硬盘，云主机，Ubuntu 18.04 Server，公网IP
 * 最低配置：2核2G，100G硬盘，云主机，Ubuntu 18.04 Server，公网IP
 
-# 运行环境
+# 环境配置
 ## Ubuntu 18.04
 ### 安装 Node.js
 打开终端，分别执行以下命令：
