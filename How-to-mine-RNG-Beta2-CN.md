@@ -4,8 +4,8 @@
 * A relatively recent CPU
 * A public network IP or reachable URL
 
-## 推荐配置
-* 普通配置：4核8G，200G硬盘，云主机
+## 矿机配置
+* 推荐配置：4核8G，200G硬盘，云主机
 * 最低配置：2核2G，100G硬盘，云主机
 
 # 环境配置
@@ -33,6 +33,14 @@ sudo apt-get install git
 ### 安装sqlite
 ```
 sudo apt-get install sqlite3
+```
+### 安装pm2
+```
+sudo npm install pm2 -g
+```
+安装完成后，输入以下命令检查是否安装成功
+```
+pm2 --version
 ```
 
 # SuperNode部署
@@ -142,19 +150,26 @@ npm install
 此步骤会执行大约5到20分钟，视网络情况
 
 # SuperNode启动
+利用pm2启动SuperNode，使其在后台运行
 ```
 # ./trustnote_pow_supernode
 
-node start.js
+pm2 start start.js
 ```
-启动成功后，可以获得SuperNote地址，如：
+启动成功后，查看运行日志
+```
+pm2 logs start
+```
+更多pm2的使用方法，参见[quick-start](https://pm2.io/doc/en/runtime/quick-start/)
+
+在日志中可以看到SuperNote的地址，如：
 ```
 ...
 Wed Apr 03 2019 16:00:35 GMT+0800 (CST): To release the terminal, type Ctrl-Z, then 'bg'
 Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY
 ...
 ```
-这个地址将用于接收少量token，用于创建押金合约
+上述日志中，FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY是该SuperNode的钱包地址，可以接收token，然后创建押金合约
 
 # 给SuperNode地址打币
 
