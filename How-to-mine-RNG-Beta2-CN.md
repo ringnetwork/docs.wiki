@@ -32,7 +32,7 @@ sudo apt-get install sqlite3
 ```
 sudo npm install pm2 -g
 ```
-安装完成后，输入以下命令检查是否安装成功
+安装完成后，输入以下命令检查是否安装成功：
 ```
 pm2 --version
 ```
@@ -44,10 +44,10 @@ pm2 --version
 https://github.com/trustnote/trustnote-pow-supernode
 
 ### 安装钱包
-安装钱包的目的可以将押金安全地址和Coinbase地址指定到钱包地址，方便观察挖矿收益，也可确保SuperNode资金安全
+安装钱包的目的可以将押金安全地址和Coinbase地址指定到钱包地址，方便观察挖矿收益，也可确保SuperNode资金安全。
 1. 访问 [https://github.com/trustnote/trustnote-pow-wallet/releases](https://github.com/trustnote/trustnote-pow-wallet/releases)，下载钱包
    - 目前仅提供Windows钱包。**注意：钱包首次启动时，请选择全账本模式(第一项，"下载完整的账本")，否则无法交易**
-2. 按照钱包提示操作，保存助记词，记录*设备地址*和*钱包地址*。
+2. 按照钱包提示操作，保存助记词，记录*设备地址*和*钱包地址*
    - 设备地址获取方法：进入钱包主页面 -> 点击右下角的“钱包” -> 点击钱包页面右上角，进入“设置”页面 -> 在“设置”页面中可获得设备地址
 
 ### 更改SuperNode配置文件
@@ -56,16 +56,24 @@ https://github.com/trustnote/trustnote-pow-supernode
 cd ./trustnote-pow-supernode
 ```
 2. 编辑conf.js
-   - 设置你的IP地址和端口，让其它节点发现你
-     - exports.port = 9193;
-     - exports.myUrl = 'ws://你的IP地址或者URL:9193';
-   - 将*设备地址*赋值到*exports.safe_device_address*
-     - exports.safe_device_address = "你的设备地址";
-   - 将*钱包地址*赋值到*exports.safe_address*
-     - exports.safe_address = "你的钱包地址";
-   - 将*钱包地址*赋值到*exports.coinbase_address*
-     - exports.coinbase_address = "你的钱包地址";
-   - **注意：要在设备地址前后加双引号**
+   - 设置你的IP地址和端口，让其它节点发现你：
+```
+exports.port = 9193;
+exports.myUrl = 'ws://你的公网IP地址或者URL:9193';
+```
+   - 将*设备地址*赋值到*exports.safe_device_address*：
+```
+exports.safe_device_address = "你的设备地址";
+```
+   - 将*钱包地址*赋值到*exports.safe_address*：
+```
+exports.safe_address = "你的钱包地址";
+```
+   - 将*钱包地址*赋值到*exports.coinbase_address*：
+```
+exports.coinbase_address = "你的钱包地址";
+```
+   - **注意：设备地址前后都要加双引号**
 
 3. 确认修改结果
 ```
@@ -141,20 +149,19 @@ console.log('finished witness conf');
 ```
 npm install
 ```
-此步骤会执行大约5到20分钟，视网络情况
+此步骤会执行大约5到20分钟，视网络情况。
 
 # SuperNode启动
-利用pm2启动SuperNode，使其在后台运行
+利用pm2启动SuperNode，使其在后台运行：
 ```
 # ./trustnote_pow_supernode
 
 pm2 start start.js
 ```
-启动成功后，查看运行日志
+启动成功后，查看运行日志。（更多pm2的使用方法，参见[quick-start](https://pm2.io/doc/en/runtime/quick-start/)）
 ```
 pm2 logs start
 ```
-更多pm2的使用方法，参见[quick-start](https://pm2.io/doc/en/runtime/quick-start/)
 
 在日志中可以看到SuperNote的地址，如：
 ```
@@ -163,7 +170,7 @@ Wed Apr 03 2019 16:00:35 GMT+0800 (CST): To release the terminal, type Ctrl-Z, t
 Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY
 ...
 ```
-上述日志中，FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY是该SuperNode的钱包地址，可以接收token，然后创建押金合约
+日志中，FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY是SuperNode的钱包地址。SuperNode的钱包地址可以接收token，然后创建押金合约。
 
 # 给SuperNode地址打币
 
