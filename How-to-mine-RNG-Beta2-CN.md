@@ -44,6 +44,7 @@ https://github.com/trustnote/trustnote-pow-supernode
 1. 访问 [https://github.com/trustnote/trustnote-pow-wallet/releases](https://github.com/trustnote/trustnote-pow-wallet/releases)，下载钱包。
    - 目前仅提供Windows钱包，zip是免安装版，解压后可直接运行
 2. 按照钱包提示操作，保存助记词，记录*设备地址*和*钱包地址*。
+   - 设备地址获取方法：进入钱包主页面 -> 点击右下角的“钱包” -> 点击钱包页面右上角，进入“设置”页面 -> 在“设置”页面中可获得设备地址
 
 ### 更改SuperNode配置文件
 1. 进入SuperNode目录
@@ -51,7 +52,9 @@ https://github.com/trustnote/trustnote-pow-supernode
 cd ./trustnote-pow-supernode
 ```
 2. 编辑conf.js
-```
-vim conf.js
-```
-
+   - 将*设备地址*赋值到*exports.safe_device_address*
+     - 参考命令：sed -i "s#exports.safe_device_address.*#exports.safe_device_address = 你的设备地址 #g" ./conf.js
+   - 将*钱包地址*赋值到*exports.safe_address*
+     - 参考命令：sed -i "s#exports.safe_address.*#exports.safe_address 你的钱包地址 #g" ./conf.js
+   - 将*钱包地址*赋值到*exports.coinbase_address*
+     - 参考命令：sed -i "s#exports.coinbase_address.*#exports.coinbase_address 你的钱包地址 #g" ./conf.js
