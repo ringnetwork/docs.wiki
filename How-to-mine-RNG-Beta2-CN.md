@@ -72,7 +72,6 @@ sed -i "s#exports.coinbase_address.*#exports.coinbase_address = 你的钱包地�
 ```
 cat ./conf.js
 ```
-查看文件是否修改成功
 
 ### 安装依赖包
 ```
