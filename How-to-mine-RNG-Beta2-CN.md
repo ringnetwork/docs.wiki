@@ -44,7 +44,7 @@ https://github.com/trustnote/trustnote-pow-supernode
 ### 安装钱包
 安装钱包的目的可以将押金安全地址和Coinbase地址指定到钱包地址，方便观察挖矿收益，也可确保SuperNode资金安全
 1. 访问 [https://github.com/trustnote/trustnote-pow-wallet/releases](https://github.com/trustnote/trustnote-pow-wallet/releases)，下载钱包
-   - 目前仅提供Windows钱包。**注意：钱包首次启动时，请选择全账本模式，否则交易无法确认**
+   - 目前仅提供Windows钱包。**注意：钱包首次启动时，请选择全账本模式(第一项，"下载完整的账本")，否则无法交易**
 2. 按照钱包提示操作，保存助记词，记录*设备地址*和*钱包地址*。
    - 设备地址获取方法：进入钱包主页面 -> 点击右下角的“钱包” -> 点击钱包页面右上角，进入“设置”页面 -> 在“设置”页面中可获得设备地址
 
