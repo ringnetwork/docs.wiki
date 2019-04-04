@@ -37,6 +37,29 @@ sudo npm install pm2 -g
 pm2 --version
 ```
 
+## MacOS
+### 安装Node.js
+下载官方安装包：[node-v8.15.1.pkg](https://nodejs.org/download/release/v8.15.1/node-v8.15.1.pkg)
+
+安装完成后，在终端中输入以下命令检查安装结果：
+```
+node -v
+```
+```
+npm -v
+```
+### 安装git
+系统自带，无需安装。若git命令无法执行，请根据系统提示操作。
+
+### 安装sqlite
+系统自带，无需安装。
+
+### 安装pm2
+在终端中执行以下命令：
+```
+npm install pm2 -g
+```
+
 # SuperNode部署
 ## 下载SuperNode程序
 [https://github.com/trustnote/trustnote-pow-supernode](https://github.com/trustnote/trustnote-pow-supernode)
