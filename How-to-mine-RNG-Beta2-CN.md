@@ -281,7 +281,7 @@ Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGH
 
 # 申请测试币
 1. 添加微信：“RNG隐私币天使”，申请加入挖矿讨论群。
-2. 加入挖矿群后，发送你的SuperNode地址，并@Horsen，领测试币。
+2. 加入挖矿群后，发送你的SuperNode地址并@Horsen，领取测试币。
 3. 按照后续步骤，创建押金合约，使能挖矿。
 
 ---
