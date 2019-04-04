@@ -1,6 +1,6 @@
 # 硬件配置
-* 推荐配置：4核8G，200G硬盘，Ubuntu 18.04 Server，公网IP
-* 最低配置：2核2G，100G硬盘，Ubuntu 18.04 Server，公网IP
+* 推荐配置：4核8G，200G硬盘，公网IP
+* 最低配置：2核2G，100G硬盘，公网IP
 
 # 环境配置
 ## Ubuntu 18.04
@@ -38,19 +38,21 @@ pm2 --version
 ```
 
 # SuperNode部署
-## Ubuntu 18.04
+## 下载SuperNode程序
+[https://github.com/trustnote/trustnote-pow-supernode](https://github.com/trustnote/trustnote-pow-supernode)
 
-### 下载SuperNode程序
-https://github.com/trustnote/trustnote-pow-supernode
+```
+git clone https://github.com/trustnote/trustnote-pow-wallet.git
+```
 
-### 安装钱包
-安装钱包的目的可以将押金安全地址和Coinbase地址指定到钱包地址，方便观察挖矿收益，也可确保SuperNode资金安全。
+## 安装钱包
+安装钱包的目的可以将押金安全地址和Coinbase地址指定到钱包地址，方便观察挖矿收益，同时确保SuperNode资金安全。
 1. 访问 [https://github.com/trustnote/trustnote-pow-wallet/releases](https://github.com/trustnote/trustnote-pow-wallet/releases)，下载钱包
    - 目前仅提供Windows钱包。**注意：钱包首次启动时，请选择全账本模式(第一项，"下载完整的账本")，否则无法交易**
 2. 按照钱包提示操作，保存助记词，记录*设备地址*和*钱包地址*
    - 设备地址获取方法：进入钱包主页面 -> 点击右下角的“钱包” -> 点击钱包页面右上角，进入“设置”页面 -> 在“设置”页面中可获得设备地址
 
-### 更改SuperNode配置文件
+## 更改SuperNode配置文件
 1. 进入SuperNode目录
 ```
 cd ./trustnote-pow-supernode
@@ -145,7 +147,7 @@ exports.KEYS_FILENAME = 'keys.json';
 console.log('finished witness conf');
 ```
 
-### 安装依赖包
+## 安装依赖包
 ```
 npm install
 ```
@@ -172,10 +174,9 @@ Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGH
 ```
 日志中，FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY是SuperNode的钱包地址。SuperNode的钱包地址可以接收token，然后创建押金合约。
 
-# 给SuperNode地址打币
-
 # 创建押金合约
-等待SuperNode接收token，约10秒钟。然后，保持SuperNode处于运行状态，用新终端连接到SuperNode，并执行以下命令：
+1. 向SuperNode地址打币，等待SuperNode接收token（约10秒钟）。
+2. 保持SuperNode处于运行状态，在SuperNode本地开启一个新终端或新建一个到SuperNode的SSH连接，然后在新终端中执行以下命令：
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[1000000] }' http://127.0.0.1:6553
 ```
@@ -189,5 +190,4 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 
 押金合约成功创建后，SuperNode会在账本同步结束后启动挖矿程序。
 
-# 向SuperNode押金合约支付更多的Token
-如果希望降低SuperNode的挖矿难度，可以向其押金合约支付更多Token。
+可以向SuperNode押金合约支付更多的Token，以降低SuperNode的PoW难度。
