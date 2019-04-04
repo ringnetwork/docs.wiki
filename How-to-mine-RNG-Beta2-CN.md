@@ -39,7 +39,7 @@ pm2 --version
 
 ## MacOS
 ### 安装Node.js
-下载官方安装包：[node-v8.15.1.pkg](https://nodejs.org/download/release/v8.15.1/node-v8.15.1.pkg)
+下载官方Mac安装包：[node-v8.15.1.pkg](https://nodejs.org/download/release/v8.15.1/node-v8.15.1.pkg)
 
 安装完成后，在终端中输入以下命令检查安装结果：
 ```
@@ -60,7 +60,42 @@ npm -v
 npm install pm2 -g
 ```
 
+## Windows10
+### 安装Node.js
+下载官方Windows安装包：[node-v8.15.1-x64.msi](https://nodejs.org/download/release/v8.15.1/node-v8.15.1-x64.msi)
+
+### 安装git
+下载官方Windows安装包：[Git](https://git-scm.com/download/win)
+
+### 安装编译工具
+以管理员身份打开PowerShell，执行以下命令：
+```
+npm install --global --production windows-build-tools
+```
+此命令会安装Python2.7和Visual Studio Build Tools 2017。
+安装成功后，配置npm：
+```
+npm config set msvs_version 2017
+```
+添加Windows环境变量：
+- GYP_MSVS_VERSION = 2017
+- 将Python2.7的安装目录“%HOMEPATH%\.windows-build-tools\python27”添加到PATH变量
+
+### 安装sqlite
+访问sqlite网站：[www.sqlite.org/download.html](https://www.sqlite.org/download.html)
+
+下载两个压缩包：[sqlite-dll](https://www.sqlite.org/2019/sqlite-dll-win32-x86-3270200.zip) [sqlite-tool](https://www.sqlite.org/2019/sqlite-tools-win32-x86-3270200.zip)
+
+以管理员身份将这两个压缩包解压到“C:\WINDOWS\system32”文件夹。
+
+### 安装pm2
+以管理员身份运行“Git Bash”，执行以下命令：
+```
+npm install pm2 -g
+```
+
 # SuperNode部署
+以下部署和配置不区分操作系统。Windows系统可在“Git Bash”中执行命令。
 ## 下载SuperNode程序
 [https://github.com/trustnote/trustnote-pow-supernode](https://github.com/trustnote/trustnote-pow-supernode)
 
