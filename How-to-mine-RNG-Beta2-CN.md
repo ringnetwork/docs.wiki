@@ -227,11 +227,15 @@ console.log('finished witness conf');
 ```
 
 ## 安装依赖包
+**推荐用国内镜像安装依赖包**：
+```
+cnpm install
+```
+或者
 ```
 npm install
 ```
-此步骤会执行大约5到20分钟，视网络情况。
-
+用npm大约耗时5到20分钟，视网络情况。
 # SuperNode启动
 利用pm2启动SuperNode，使其在后台运行：
 ```
