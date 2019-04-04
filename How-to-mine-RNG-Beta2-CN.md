@@ -152,7 +152,7 @@ exports.safe_address = "你的钱包地址";
 ```
    - 将*钱包地址*赋值到*exports.coinbase_address*：
 ```
-exports.coinbase_address = "你的钱包地址";
+exports.coinbase_address = "你的钱包地址";//可以与safe_address不同
 ```
    - **注意：设备地址前后都要加双引号**
 
@@ -208,9 +208,9 @@ exports.deviceName = 'Supernode';
 exports.permanent_pairing_secret = 'randomstring';
 
 // change the address to your own
-exports.safe_address = VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV; //你的钱包地址
-exports.safe_device_address = 0RSXLDX5GVTK73KXXAK4LSJWWVB72EI52; //你的设备地址，在钱包里查看
-exports.coinbase_address = VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV; //你的钱包地址，可以与safe_address不同
+exports.safe_address = "VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV"; //你的钱包地址
+exports.safe_device_address = "0RSXLDX5GVTK73KXXAK4LSJWWVB72EI52"; //你的设备地址，在钱包里查看
+exports.coinbase_address = "VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV"; //你的钱包地址，可以与safe_address不同
 
 
 exports.bSingleAddress = true;
