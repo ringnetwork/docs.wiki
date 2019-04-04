@@ -1,8 +1,8 @@
 # 硬件配置
-* 推荐配置：4核8G，200G硬盘，公网IP
-* 最低配置：2核2G，100G硬盘，公网IP
+* 推荐配置：4核8G，200G硬盘，公网IP或URL
+* 最低配置：2核2G，100G硬盘，公网IP或URL
 
-公网IP可以在[https://www.natfrp.org](https://www.natfrp.org)免费申请和使用。
+**公网IP（URL）可以在[https://www.natfrp.org](https://www.natfrp.org)免费申请和使用。（已测试成功）**
 
 # 环境配置
 - Linux
@@ -123,8 +123,8 @@ cd ./trustnote-pow-supernode
 2. 编辑conf.js
    - 设置你的IP地址和端口，让其它节点发现你：
 ```
-exports.port = 9193;
-exports.myUrl = 'ws://你的公网IP地址或者URL:9193';
+exports.port = 9193;//你的本地开放端口
+exports.myUrl = 'ws://IP or URL: xxxx';//你的公网IP或URL:端口()
 ```
    - 将*设备地址*赋值到*exports.safe_device_address*：
 ```
@@ -192,9 +192,9 @@ exports.deviceName = 'Supernode';
 exports.permanent_pairing_secret = 'randomstring';
 
 // change the address to your own
-exports.safe_address = VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV;
-exports.safe_device_address = 0RSXLDX5GVTK73KXXAK4LSJWWVB72EI52;
-exports.coinbase_address = VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV;
+exports.safe_address = VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV; //你的钱包地址
+exports.safe_device_address = 0RSXLDX5GVTK73KXXAK4LSJWWVB72EI52; //你的设备地址，在钱包里查看
+exports.coinbase_address = VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV; //你的钱包地址，可以与safe_address不同
 
 
 exports.bSingleAddress = true;
