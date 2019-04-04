@@ -2,6 +2,8 @@
 * 推荐配置：4核8G，200G硬盘，公网IP
 * 最低配置：2核2G，100G硬盘，公网IP
 
+公网IP可以在[https://www.natfrp.org](https://www.natfrp.org)免费申请和使用。
+
 # 环境配置
 - Linux
 - MacOS
