@@ -3,7 +3,10 @@
 * 最低配置：2核2G，100G硬盘，公网IP
 
 # 环境配置
-## Ubuntu 18.04
+- Linux
+- MacOS
+- Windows
+## Linux(Ubuntu 18.04)
 ### 安装 Node.js
 打开终端，分别执行以下命令：
 ```
@@ -60,7 +63,7 @@ npm -v
 sudo npm install pm2 -g
 ```
 
-## Windows10
+## Windows
 ### 安装Node.js
 下载官方Windows安装包：[node-v8.15.1-x64.msi](https://nodejs.org/download/release/v8.15.1/node-v8.15.1-x64.msi)
 
