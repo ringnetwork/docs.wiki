@@ -257,6 +257,13 @@ Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGH
 ```
 日志中，FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY是SuperNode的钱包地址。SuperNode的钱包地址可以接收token，然后创建押金合约。
 
+在浏览器中输入你的“公网IP/URL:端口”，如果能显示信息，如“Upgrade Required”，说明网络通信正常。
+
+# 申请测试币
+1. 添加微信：“RNG隐私币天使”，申请加入挖矿讨论群。
+2. 加入挖矿群后，发送你的SuperNode地址，并@Horsen，领测试币。
+3. 按照后续步骤，创建押金合约，使能挖矿。
+
 # 创建押金合约
 1. 向SuperNode地址打币，等待SuperNode接收token（约10秒钟）。
 2. 保持SuperNode处于运行状态，在SuperNode本地开启一个新终端或新建一个到SuperNode的SSH连接，然后在新终端中执行以下命令：
@@ -271,9 +278,13 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 ```
 其中，"W3MMU32YURN6XISK5YADI4QQXKRH5INK"是该SuperNode的押金合约地址。
 
-押金合约成功创建后，SuperNode会在账本同步结束后启动挖矿程序。
+押金合约成功创建后，SuperNode会在账本同步结束后启动挖矿程序。提示信息及含义如下：
+- Start Mining -- 已开始挖矿
+- Mining Success -- 挖矿成功
+- Coinbase Reward -- 获得挖矿奖励
+如果能在钱包中看到挖矿奖励，说明SuperNode节点部署正常。
 
-可以向SuperNode押金合约支付更多的Token，以降低SuperNode的PoW难度。
+**可以向SuperNode押金合约支付更多Token，降低PoW难度**。
 
 # 本地数据存储
 ## SuperNode数据存储目录及文件说明
