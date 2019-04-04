@@ -1,12 +1,12 @@
 **目录**
 - [硬件配置](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E7%A1%AC%E4%BB%B6%E9%85%8D%E7%BD%AE)
-- [环境配置](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
-  - [Linux](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#linuxubuntu-1804)
-  - [MacOS](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#macos)
-  - [Windows](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#windows)
-- [SuperNode部署](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#supernode%E9%83%A8%E7%BD%B2)
+- [环境配置](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+  - [Linux](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#linuxubuntu-1804)
+  - [MacOS](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#macos)
+  - [Windows](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#windows)
+- [SuperNode部署](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#supernode%E9%83%A8%E7%BD%B2)
 - [启动SuperNode]()
-- [申请测试币](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#%E7%94%B3%E8%AF%B7%E6%B5%8B%E8%AF%95%E5%B8%81)
+- [申请测试币](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#%E7%94%B3%E8%AF%B7%E6%B5%8B%E8%AF%95%E5%B8%81)
 - [创建押金合约]()
 - [本地数据说明]()
 
