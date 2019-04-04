@@ -80,6 +80,11 @@ sudo npm install pm2 -g
 ### 安装Node.js
 下载官方Windows安装包：[node-v8.15.1-x64.msi](https://nodejs.org/download/release/v8.15.1/node-v8.15.1-x64.msi)
 
+**推荐安装cnpm**，替代npm，加快后续部署，cnpm安装命令：
+```
+npm install -g cnpm --registry=https://registry.npm.taobao.org
+```
+
 ### 安装git
 下载官方Windows安装包：[Git](https://git-scm.com/download/win)
 
