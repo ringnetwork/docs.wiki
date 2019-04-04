@@ -25,11 +25,10 @@ node -v
 npm -v
 ```
 
-可以用cnpm替代npm加快后续部署，cnpm安装命令：
+**推荐安装cnpm**，替代npm，加快后续部署，cnpm安装命令：
 ```
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
-
 
 ### 安装 git
 ```
@@ -59,7 +58,8 @@ node -v
 ```
 npm -v
 ```
-可以用cnpm替代npm加快后续部署，cnpm安装命令：
+
+**推荐安装cnpm**，替代npm，加快后续部署，cnpm安装命令：
 ```
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
@@ -97,7 +97,7 @@ npm config set msvs_version 2017
 - GYP_MSVS_VERSION = 2017
 - 将Python2.7的安装目录“%HOMEPATH%\.windows-build-tools\python27”添加到PATH变量
 
-可以用cnpm替代npm加快后续部署，cnpm安装命令：
+**推荐安装cnpm**，替代npm，加快后续部署，cnpm安装命令：
 ```
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
