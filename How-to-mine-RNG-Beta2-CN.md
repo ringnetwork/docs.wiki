@@ -4,6 +4,8 @@
 
 **公网IP（URL）可以在[https://www.natfrp.org](https://www.natfrp.org)免费申请和使用。（已测试成功）**
 
+---
+
 # 环境配置
 - Linux
 - MacOS
@@ -114,6 +116,8 @@ cnpm config set msvs_version 2017
 ```
 cnpm install pm2 -g
 ```
+
+---
 
 # SuperNode部署
 以下部署和配置不区分操作系统。Windows系统可在“Git Bash”中执行命令。
@@ -259,10 +263,14 @@ Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGH
 
 在浏览器中输入你的“公网IP/URL:端口”，如果能显示信息，如“Upgrade Required”，说明网络通信正常。
 
+---
+
 # 申请测试币
 1. 添加微信：“RNG隐私币天使”，申请加入挖矿讨论群。
 2. 加入挖矿群后，发送你的SuperNode地址，并@Horsen，领测试币。
 3. 按照后续步骤，创建押金合约，使能挖矿。
+
+---
 
 # 创建押金合约
 1. 向SuperNode地址打币，等待SuperNode接收token（约10秒钟）。
@@ -285,6 +293,8 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 如果能在钱包中看到挖矿奖励，说明SuperNode节点部署正常。
 
 **可以向SuperNode押金合约支付更多Token，降低PoW难度**。
+
+---
 
 # 本地数据存储
 ## SuperNode数据存储目录及文件说明
