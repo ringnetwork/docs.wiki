@@ -25,6 +25,12 @@ node -v
 npm -v
 ```
 
+可以用cnpm替代npm加快后续部署，cnpm安装命令：
+```
+npm install -g cnpm --registry=https://registry.npm.taobao.org
+```
+
+
 ### 安装 git
 ```
 sudo apt-get install git
@@ -53,6 +59,11 @@ node -v
 ```
 npm -v
 ```
+可以用cnpm替代npm加快后续部署，cnpm安装命令：
+```
+npm install -g cnpm --registry=https://registry.npm.taobao.org
+```
+
 ### 安装git
 系统自带，无需安装。若git命令无法执行，请根据系统提示操作。
 
@@ -85,6 +96,11 @@ npm config set msvs_version 2017
 添加Windows环境变量：
 - GYP_MSVS_VERSION = 2017
 - 将Python2.7的安装目录“%HOMEPATH%\.windows-build-tools\python27”添加到PATH变量
+
+可以用cnpm替代npm加快后续部署，cnpm安装命令：
+```
+npm install -g cnpm --registry=https://registry.npm.taobao.org
+```
 
 ### 安装sqlite
 访问sqlite网站：[www.sqlite.org/download.html](https://www.sqlite.org/download.html)
