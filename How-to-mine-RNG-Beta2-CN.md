@@ -100,7 +100,7 @@ npm install pm2 -g
 [https://github.com/trustnote/trustnote-pow-supernode](https://github.com/trustnote/trustnote-pow-supernode)
 
 ```
-git clone https://github.com/trustnote/trustnote-pow-wallet.git
+git clone https://github.com/trustnote/trustnote-pow-supernode.git
 ```
 
 ## 安装钱包
