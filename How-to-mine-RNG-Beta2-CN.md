@@ -91,12 +91,12 @@ npm install -g cnpm --registry=https://registry.npm.taobao.org
 ### 安装编译工具
 以管理员身份打开PowerShell，执行以下命令：
 ```
-npm install --global --production windows-build-tools
+cnpm install --global --production windows-build-tools
 ```
 此命令会安装Python2.7和Visual Studio Build Tools 2017。
 安装成功后，配置npm：
 ```
-npm config set msvs_version 2017
+cnpm config set msvs_version 2017
 ```
 添加Windows环境变量：
 - GYP_MSVS_VERSION = 2017
@@ -112,7 +112,7 @@ npm config set msvs_version 2017
 ### 安装pm2
 以管理员身份运行“Git Bash”，执行以下命令：
 ```
-npm install pm2 -g
+cnpm install pm2 -g
 ```
 
 # SuperNode部署
