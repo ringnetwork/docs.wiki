@@ -191,3 +191,18 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 押金合约成功创建后，SuperNode会在账本同步结束后启动挖矿程序。
 
 可以向SuperNode押金合约支付更多的Token，以降低SuperNode的PoW难度。
+
+# 本地数据存储
+## SuperNode数据存储目录
+Linux: ~/.config/trustnote-pow-supernode/
+MacOS: ~/Library/Application Support/trustnote-pow-supernode/
+Windows: %LOCALAPPDATA%\trustnote-pow-supernode
+
+- key.json 包含了该节点的助记词，可以使用该助记词恢复钱包；
+- log.txt 为挖矿程序的日志文件；
+- trustnote.sqlite 为数据库文件。
+
+## 钱包数据存储目录
+Linux: ~/.config/trustnote-wallet-beta2/
+MacOS: ~/Library/Application Support/trustnote-wallet-beta2/
+Windows: %LOCALAPPDATA%\trustnote-wallet-beta2
