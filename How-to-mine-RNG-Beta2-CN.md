@@ -1,3 +1,15 @@
+**目录**
+- [硬件配置](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E7%A1%AC%E4%BB%B6%E9%85%8D%E7%BD%AE)
+- [环境配置](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+  - [Linux](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#linuxubuntu-1804)
+  - [MacOS](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#macos)
+  - [Windows](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#windows)
+- [SuperNode部署](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#supernode%E9%83%A8%E7%BD%B2)
+- [启动SuperNode]()
+- [申请测试币](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/_edit#%E7%94%B3%E8%AF%B7%E6%B5%8B%E8%AF%95%E5%B8%81)
+- [创建押金合约]()
+- [本地数据说明]()
+
 ---
 
 # 硬件配置
@@ -9,9 +21,6 @@
 ---
 
 # 环境配置
-- Linux
-- MacOS
-- Windows
 ## Linux(Ubuntu 18.04)
 ### 安装 Node.js
 打开终端，分别执行以下命令：
@@ -242,7 +251,10 @@ cnpm install
 npm install
 ```
 用npm大约耗时5到20分钟，视网络情况。
-# SuperNode启动
+
+---
+
+# 启动SuperNode
 利用pm2启动SuperNode，使其在后台运行：
 ```
 # ./trustnote_pow_supernode
@@ -298,7 +310,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 
 ---
 
-# 本地数据存储
+# 本地数据说明
 ## SuperNode数据存储目录及文件说明
 Linux: 
 ```
