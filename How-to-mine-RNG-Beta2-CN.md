@@ -57,7 +57,7 @@ npm -v
 ### 安装pm2
 在终端中执行以下命令：
 ```
-npm install pm2 -g
+sudo npm install pm2 -g
 ```
 
 ## Windows10
