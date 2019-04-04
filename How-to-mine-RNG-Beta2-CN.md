@@ -124,7 +124,7 @@ cd ./trustnote-pow-supernode
    - 设置你的IP地址和端口，让其它节点发现你：
 ```
 exports.port = 9193;//你的本地开放端口
-exports.myUrl = 'ws://IP or URL: xxxx';//你的公网IP或URL:端口()
+exports.myUrl = 'ws://IP or URL: xxxx';//你的公网IP或URL:你的公网端口
 ```
    - 将*设备地址*赋值到*exports.safe_device_address*：
 ```
