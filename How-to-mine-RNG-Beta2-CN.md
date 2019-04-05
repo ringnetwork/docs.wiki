@@ -163,7 +163,7 @@ exports.safe_device_address = "你的设备地址";
 ```
    - 将*钱包地址*赋值到*exports.safe_address*：
 ```
-exports.safe_address = "你的钱包地址";
+exports.safe_address = "你的App钱包地址";
 ```
    - 将*钱包地址*赋值到*exports.coinbase_address*：
 ```
@@ -266,14 +266,14 @@ pm2 start start.js
 pm2 logs start
 ```
 
-在日志中可以看到SuperNote的地址，如：
+在日志中可以看到SuperNote地址，如：
 ```
 ...
 Wed Apr 03 2019 16:00:35 GMT+0800 (CST): To release the terminal, type Ctrl-Z, then 'bg'
 Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY
 ...
 ```
-日志中，FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY是SuperNode的钱包地址。SuperNode的钱包地址可以接收token，然后创建押金合约。
+日志中，FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY是SuperNode地址。SuperNode地址可以接收token，用于创建押金合约。
 
 在浏览器中输入你的“公网IP/URL:端口”，如果能显示信息，如“Upgrade Required”，说明网络通信正常。
 
