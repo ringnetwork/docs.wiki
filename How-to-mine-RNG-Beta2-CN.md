@@ -16,8 +16,6 @@
 * 推荐配置：4核8G，200G硬盘，公网IP或URL
 * 最低配置：2核2G，100G硬盘，公网IP或URL
 
-**公网IP（URL）可以在[https://www.natfrp.org](https://www.natfrp.org)免费申请和使用。（已测试成功）**
-
 ---
 
 # 环境配置
