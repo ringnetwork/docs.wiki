@@ -8,6 +8,7 @@
 - User Documentation
     - [[Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet API Guide|Wallet-API-Guide]]
+    - [[Explorer API Guide|Explorer-API_Guide]]
     - [Building Ring Network](https://github.com/ringnetwork/ringnetwork/blob/master/doc/build.md)
     - [[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]
 - [[FAQ|FAQ]]
