@@ -58,7 +58,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getbalance", "params":["4T7YVRU
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3", 1000000] }' http://127.0.0.1:6553
 ```
-其中，params指定接收地址和转账金额。**注意，金额数量的单位是note**，1000000表示发送 1 MN，即 1 RNG。
+其中，params指定接收地址和转账金额。**注意，金额数量的单位是note**，1000000表示发送 1 RNG。
 
 ### 获取peer list
 ```
