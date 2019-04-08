@@ -4,12 +4,12 @@
     - [[How to run a Ring Network Node|How-to-run-a-RingNetwork-node]]
     - [[How to use the Ring Network Wallet|How-to-use-the-RingNetwork-wallet]]
     - [[How to mine RNG|How-to-mine-RNG]]
-    - [[How to mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2]]
+    - [[How to mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2-CN]]
 - User Documentation
     - [[Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet API Guide|Wallet-API-Guide]]
     - [Building Ring Network](https://github.com/ringnetwork/ringnetwork/blob/master/doc/build.md)
-    - [[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]
+    - [[Super Node Management (Beta2 CN)|Super-Node-Management]]
 - [[FAQ|FAQ]]
 - [Code of Conduct](https://github.com/ringnetwork/doc/blob/master/CODE_OF_CONDUCT.md)
 
