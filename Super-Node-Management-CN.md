@@ -1,5 +1,5 @@
 # 数据存储位置
-## 目录
+## SuperNode数据目录
 Linux: 
 ```
 ~/.config/trustnote-pow-supernode/
@@ -13,10 +13,24 @@ Windows:
 %LOCALAPPDATA%\trustnote-pow-supernode
 ```
 
-## 文件
+文件内容:
 - key.json 包含了该节点的助记词，可以使用该助记词恢复钱包；
 - log.txt 为挖矿程序的日志文件；
 - *.sqlite 为数据库文件。
+
+## 钱包App数据目录
+Linux: 
+```
+~/.config/trustnote-wallet-beta2/
+```
+MacOS:
+```
+~/Library/Application Support/trustnote-wallet-beta2/
+```
+Windows:
+```
+%LOCALAPPDATA%\trustnote-wallet-beta2
+```
 
 # 管理
 ## 查询助记词
