@@ -13,10 +13,10 @@ Windows:
 %LOCALAPPDATA%\trustnote-pow-supernode
 ```
 
-文件内容:
-- key.json 包含了该节点的助记词，可以使用该助记词恢复钱包；
-- log.txt 为挖矿程序的日志文件；
-- *.sqlite 为数据库文件。
+Super Node数据文件:
+- keys.json 密钥文件，包含该SuperNode的助记词；
+- log.txt 挖矿程序的日志文件；
+- *.sqlite 数据库文件。
 
 ## 钱包App数据目录
 Linux: 
