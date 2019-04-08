@@ -341,6 +341,9 @@ Windows:
 ```
 %LOCALAPPDATA%\trustnote-wallet-beta2
 ```
+
 ---
+
 # Super Node 管理
-请参见[[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]
+
+请参见[[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]。
