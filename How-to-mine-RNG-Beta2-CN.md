@@ -326,7 +326,7 @@ Windows:
 文件说明：
 - key.json 包含了该节点的助记词，可以使用该助记词恢复钱包；
 - log.txt 为挖矿程序的日志文件；
-- trustnote.sqlite 为数据库文件。
+- *.sqlite 为数据库文件。
 
 ## 钱包数据存储目录
 Linux: 
