@@ -9,7 +9,7 @@
     - [[Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet API Guide|Wallet-API-Guide]]
     - [Building Ring Network](https://github.com/ringnetwork/ringnetwork/blob/master/doc/build.md)
-    - [[Super Node Management|Super-Node-Management]]
+    - [[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]
 - [[FAQ|FAQ]]
 - [Code of Conduct](https://github.com/ringnetwork/doc/blob/master/CODE_OF_CONDUCT.md)
 
