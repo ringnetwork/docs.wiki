@@ -309,4 +309,4 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 ---
 
 # SuperNode管理维护
-SuperNode管理和维护的相关方法，请参见[[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]。
+SuperNode管理和维护的相关内容，请参见[[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]。
