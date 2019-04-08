@@ -118,3 +118,16 @@ select count(*) from units;
 ```
 select * from units where unit='查询单元的哈希';
 ```
+
+## 其它
+
+### 利用日志文件快速查看网路连接情况
+```
+tail -f log.txt | grep connection
+```
+执行结果示例：
+```
+Mon Apr 08 2019 16:43:09 GMT+0800 (CST): 13 incoming connections,
+			12 outgoing connections,
+			0 outgoing connections being opened
+```
