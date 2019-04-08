@@ -8,7 +8,7 @@
 - [启动SuperNode](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E5%90%AF%E5%8A%A8supernode)
 - [申请测试币](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#%E7%94%B3%E8%AF%B7%E6%B5%8B%E8%AF%95%E5%B8%81)
 - [创建押金合约](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E5%88%9B%E5%BB%BA%E6%8A%BC%E9%87%91%E5%90%88%E7%BA%A6)
-- [本地数据说明](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E6%9C%AC%E5%9C%B0%E6%95%B0%E6%8D%AE%E8%AF%B4%E6%98%8E)
+- [SuperNode管理](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#super-node-%E7%AE%A1%E7%90%86)
 
 ---
 
@@ -308,42 +308,5 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 
 ---
 
-# 本地数据说明
-## SuperNode数据存储目录及文件说明
-Linux: 
-```
-~/.config/trustnote-pow-supernode/
-```
-MacOS:
-```
-~/Library/Application Support/trustnote-pow-supernode/
-```
-Windows: 
-```
-%LOCALAPPDATA%\trustnote-pow-supernode
-```
-
-文件说明：
-- key.json 包含了该节点的助记词，可以使用该助记词恢复钱包；
-- log.txt 为挖矿程序的日志文件；
-- *.sqlite 为数据库文件。
-
-## 钱包数据存储目录
-Linux: 
-```
-~/.config/trustnote-wallet-beta2/
-```
-MacOS:
-```
-~/Library/Application Support/trustnote-wallet-beta2/
-```
-Windows:
-```
-%LOCALAPPDATA%\trustnote-wallet-beta2
-```
-
----
-
-# Super Node 管理
-
-请参见[[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]。
+# SuperNode管理维护
+SuperNode管理和维护的相关方法，请参见[[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]。
