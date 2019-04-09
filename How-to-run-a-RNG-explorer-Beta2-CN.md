@@ -51,7 +51,7 @@ pm2 start explorer.js --name explorer
 ```
 启动成功后，查看运行日志。（更多pm2的使用方法，参见[quick-start](https://pm2.io/doc/en/runtime/quick-start/)）
 ```
-pm2 logs start
+pm2 logs explorer
 ```
 
 # 访问Explorer
