@@ -1,7 +1,7 @@
 # 环境配置
 搭建Ring Network Explorer所需的环境与[[How to mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2-CN]]相同，参见[Super Node环境配置](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 
-# Explorer部署
+# 部署
 Ring Network Explorer部署与[SuperNode部署](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#supernode%E9%83%A8%E7%BD%B2)相似，主要区别是Explorer的git仓库与Super Node不同，并且启动脚本不同。
 
 [https://github.com/trustnote/trustnote-pow-explorer](https://github.com/trustnote/trustnote-pow-explorer)
@@ -44,7 +44,7 @@ npm install
 ```
 用npm大约耗时5到20分钟，视网络情况。
 
-# 启动Explorer
+# 启动
 利用pm2启动Explorer，使其在后台运行：
 ```
 pm2 start explorer.js --name explorer
