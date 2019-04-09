@@ -8,7 +8,7 @@
 - [启动SuperNode](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E5%90%AF%E5%8A%A8supernode)
 - [申请测试币](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#%E7%94%B3%E8%AF%B7%E6%B5%8B%E8%AF%95%E5%B8%81)
 - [创建押金合约](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E5%88%9B%E5%BB%BA%E6%8A%BC%E9%87%91%E5%90%88%E7%BA%A6)
-- [SuperNode管理维护](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#supernode%E7%AE%A1%E7%90%86%E7%BB%B4%E6%8A%A4)
+- [管理和维护](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#supernode%E7%AE%A1%E7%90%86%E7%BB%B4%E6%8A%A4)
 
 ---
 
