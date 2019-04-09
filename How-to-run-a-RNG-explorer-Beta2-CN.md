@@ -1,5 +1,5 @@
 # 环境配置
-搭建Ring Network Explorer所需的环境与[[How to mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2-CN]]相同，参见[Super Node环境配置](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+Ring Network Explorer所需的运行环境与SuperNode相同，参见[Super Node环境配置](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 
 # 部署
 Ring Network Explorer部署与[SuperNode部署](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#supernode%E9%83%A8%E7%BD%B2)相似，主要区别是Explorer的git仓库与Super Node不同，并且启动脚本不同。
