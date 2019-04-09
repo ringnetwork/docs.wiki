@@ -257,11 +257,11 @@ npm install
 ```
 # ./trustnote_pow_supernode
 
-pm2 start start.js
+pm2 start start.js --name supernode
 ```
 启动成功后，查看运行日志。（更多pm2的使用方法，参见[quick-start](https://pm2.io/doc/en/runtime/quick-start/)）
 ```
-pm2 logs start
+pm2 logs supernode
 ```
 
 在日志中可以看到SuperNote地址，如：
