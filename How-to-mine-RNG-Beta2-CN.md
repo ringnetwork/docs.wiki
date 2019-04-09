@@ -355,6 +355,7 @@ cnpm install
 ```
 npm install
 ```
+此方式，不会覆盖conf.js文件，无需重新配置SuperNode的网络、安全地址和Coinbase地址。
 
 ## 查询助记词
 进入数据目录，直接用本文编辑器打开key.json文件，或者在终端中查看该文件。
