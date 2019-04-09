@@ -55,4 +55,4 @@ pm2 logs start
 ```
 
 # 访问Explorer
-请使用Chrome浏览器访问，若你的webPort是8000，则本地访问：https://127.0.0.1:8000，或者访问：https://你的公网IP:8000
+请使用Chrome浏览器访问，若你的webPort是8000，则本地访问： https://127.0.0.1:8000 ，或者访问： https://你的公网IP:8000
