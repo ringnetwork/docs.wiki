@@ -342,6 +342,20 @@ Windows:
 %LOCALAPPDATA%\trustnote-wallet-beta2
 ```
 
+## 更新SuperNode程序
+进入SuperNode程序目录，执行：
+```
+git pull
+```
+然后，更新依赖包：
+```
+cnpm install
+```
+或者
+```
+npm install
+```
+
 ## 查询助记词
 进入数据目录，直接用本文编辑器打开key.json文件，或者在终端中查看该文件。
 ```
