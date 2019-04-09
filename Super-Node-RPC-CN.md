@@ -1,7 +1,7 @@
 **注意：**
 - **出于安全考虑，RPC接口仅允许本地访问**
 - **请确认SuperNode程序是最新版，无需删除本地数据库**。
-  - (更新SuperNode程序](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E6%9B%B4%E6%96%B0supernode%E7%A8%8B%E5%BA%8F)
+  - [更新SuperNode程序](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E6%9B%B4%E6%96%B0supernode%E7%A8%8B%E5%BA%8F)
 
 ### 查询当前地址
 ```
