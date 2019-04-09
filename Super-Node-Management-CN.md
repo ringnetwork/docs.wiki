@@ -41,7 +41,7 @@ cat key.json
 
 ## RPC接口
 
-**注意：使用RPC命令前，请重新部署SuperNode。若无特殊说明，无需删除本地数据库，SuperNode原来的”。**
+**注意：使用RPC接口前，请重新部署SuperNode。若无特殊说明，无需删除本地数据库，SuperNode原来的”。**
 
 ### 查询当前地址
 ```
