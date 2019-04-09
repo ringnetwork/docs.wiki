@@ -309,4 +309,55 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 ---
 
 # SuperNode管理维护
-SuperNode管理和维护的相关内容，请参见[[Super Node Management (Beta2 CN)|Super-Node-Management-CN]]。
+## 数据存储目录
+Linux: 
+```
+~/.config/trustnote-pow-supernode/
+```
+MacOS:
+```
+~/Library/Application Support/trustnote-pow-supernode/
+```
+Windows: 
+```
+%LOCALAPPDATA%\trustnote-pow-supernode
+```
+
+Super Node数据文件:
+- keys.json 密钥文件，包含该SuperNode的助记词；
+- log.txt 挖矿程序的日志文件；
+- *.sqlite 数据库文件。
+
+## 钱包App数据目录
+Linux: 
+```
+~/.config/trustnote-wallet-beta2/
+```
+MacOS:
+```
+~/Library/Application Support/trustnote-wallet-beta2/
+```
+Windows:
+```
+%LOCALAPPDATA%\trustnote-wallet-beta2
+```
+
+## 查询助记词
+进入数据目录，直接用本文编辑器打开key.json文件，或者在终端中查看该文件。
+```
+cat key.json
+```
+
+## 利用日志文件快速查看网路连接情况
+```
+tail -f log.txt | grep connection
+```
+执行结果示例：
+```
+Mon Apr 08 2019 16:43:09 GMT+0800 (CST): 13 incoming connections,
+			12 outgoing connections,
+			0 outgoing connections being opened
+```
+
+## RPC接口
+更多SuperNode管理和维护的相关内容，请参见[[Super Node RPC (CN) | Super-Node-RPC-CN]]。
