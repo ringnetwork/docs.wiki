@@ -5,6 +5,7 @@
     - [[How to use the Ring Network Wallet|How-to-use-the-RingNetwork-wallet]]
     - [[How to mine RNG|How-to-mine-RNG]]
     - [[How to mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2-CN]]
+    - [[How to run a RNG explorer (Beta2 CN)|How-to-run-a-RNG-explorer-Beta2-CN]]
 - User Documentation
     - [[Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet API Guide|Wallet-API-Guide]]
