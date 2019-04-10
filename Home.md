@@ -1,6 +1,7 @@
 # Welcome to the Ring Network Wiki!
 
 [![Gitter](https://badges.gitter.im/Ring-Network/community.svg)](https://gitter.im/Ring-Network/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+[![Documentation Wiki](https://img.shields.io/badge/doc-wiki-blue.svg)](https://github.com/ringnetwork/docs/wiki)
 
 # Ring Network
 
