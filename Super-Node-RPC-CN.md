@@ -1,8 +1,10 @@
-**注意：**
-- **本文适用于Explorer和SuperNode。但出于安全考虑，SuperNode的RPC接口仅允许本地访问**
-- **请确认SuperNode程序是最新版，无需删除本地数据库**
-  - [如何更新SuperNode程序？](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E6%9B%B4%E6%96%B0supernode%E7%A8%8B%E5%BA%8F)
-- **通过修改conf.js文件的rpcInterface和rpcPort，可以修改rpc接口的访问权限，默认允许127.0.0.1访问，默认端口6553**
+
+## RPC接口列表
+
+### 获取当前节点信息
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getinfo", "params":[] }' http://127.0.0.1:6553
+```
 
 ### 查询当前地址
 ```
@@ -21,12 +23,14 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ
 ```
 其中，params指定接收地址和转账金额。**注意，金额数量的单位是note**，1000000表示发送 1 RNG。
 
+
+
 ### 获取peer list
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"getPeerList", "params":[] }' http://127.0.0.1:6553
 ```
 
-### 状态查询
+### 挖矿状态查询
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"miningStatus", "params":[] }' http://127.0.0.1:6553
 ```
@@ -46,6 +50,12 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"miningStatus", "params":[] }' h
 - inflationRatio：年化通胀率
 注意：本地账本的当前轮次和当前稳定高度可能小于全网的实际值。
 
+### 查询地址是否有效
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"checkAddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3"] }' http://127.0.0.1:6553
+```
+其中，params指定要查询的地址。
+
 ## 其它
 
 ### 利用日志文件快速查看网路连接情况
@@ -58,3 +68,9 @@ Mon Apr 08 2019 16:43:09 GMT+0800 (CST): 13 incoming connections,
 			12 outgoing connections,
 			0 outgoing connections being opened
 ```
+
+**注意：**
+- **本文适用于Explorer和SuperNode。但出于安全考虑，SuperNode的RPC接口仅允许本地访问**
+- **请确认SuperNode程序是最新版，无需删除本地数据库**
+  - [如何更新SuperNode程序？](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E6%9B%B4%E6%96%B0supernode%E7%A8%8B%E5%BA%8F)
+- **通过修改conf.js文件的rpcInterface和rpcPort，可以修改rpc接口的访问权限，默认允许127.0.0.1访问，默认端口6553**
