@@ -45,41 +45,6 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"miningStatus", "params":[] }' h
 - max_mci：当前稳定高度
 注意：本地账本的当前轮次和当前稳定高度可能小于全网的实际值。
 
-## 常用SQL查询
-查询数据库前，先进入本地数据目录，用sqlite3打开数据库文件，如：
-```
-sqlite3 "sqlite文件名"
-```
-查询结束后，推出SQL查询，在sqlite3交互终端中输入：
-```
-.exit
-```
-
-### 查询当前连接的peer
-```
-select * from peers;
-```
-
-### 获取所有peer
-```
-select * from peer_hosts;
-```
-
-### 获取所有peer的url
-```
-select * from peer_host_urls; 
-```
-
-### 查询本地数据库中的单元总数
-```
-select count(*) from units;
-```
-
-### 查询单元内容
-```
-select * from units where unit='查询单元的哈希';
-```
-
 ## 其它
 
 ### 利用日志文件快速查看网路连接情况
