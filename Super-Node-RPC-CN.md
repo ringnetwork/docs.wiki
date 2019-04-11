@@ -5,6 +5,14 @@
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"getinfo", "params":[] }' http://127.0.0.1:6553
 ```
+上面命令执行结果示例：
+```
+{"last_mci":63136,"last_stable_mci":63136,"count_unhandled":0}
+```
+其中：
+- last_mci：当前节点最大的mci
+- last_stable_mci：当前节点最新的稳定mci
+- count_unhandled：当前节点待处理的单元数
 
 ### 查询当前地址
 ```
@@ -16,6 +24,13 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getMyAddress", "params":[] }' h
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"getbalance", "params":["4T7YVRUWMVAJIBSWCP35C7OGCX33SAYO"] }' http://127.0.0.1:6553
 ```
 其中，params指定要查询的地址。此命令可以只能查询当前supernode地址的余额。
+上面命令执行结果示例：
+```
+{"base":{"stable":27924300957,"pending":0}}
+```
+其中：
+- stable：当前地址中的可用余额
+- pending：当前地址中的未确认余额
 
 ### 交易
 ```
