@@ -5,13 +5,12 @@
     - [[How to Run A RNG Explorer (Beta2 CN)|How-to-run-a-RNG-Explorer-Beta2-CN]]
 - User Documentation
     - [[Super Node RPC (CN) | Super-Node-RPC-CN]]
+- [[Design Discussions|Design-discussions]]
 - [[FAQ|FAQ]]
 - [Code of Conduct](https://github.com/ringnetwork/doc/blob/master/CODE_OF_CONDUCT.md)
 
 **Contributing**
 - [Contributing Guide](https://github.com/ringnetwork/doc/blob/master/CONTRIBUTING.md)
-- [Code Structure](https://github.com/ringnetwork/ringnetwork/blob/master/doc/code_structure.md)
-- [Code coverage and metrics](Code-coverage-and-metrics)
 
 **Mining**
 - [[Miners|Community-projects#miners]]
