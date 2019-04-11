@@ -88,6 +88,17 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getPeerList", "params":[] }' ht
 - incoming connections：所有连入本节点的节点
 - outgoing connections：本节点所有连出的节点
 
+### 创建押金合约
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[1000000] }' http://127.0.0.1:6553
+```
+其中，1000000为打入押金合约的金额，该值不能为0，也不能大于给SuperNode地址打币的金额。
+若押金合约创建成功，会返回如下格式的内容：
+```
+{"jsonrpc":"2.0","result":"W3MMU32YURN6XISK5YADI4QQXKRH5INK","id":1}
+```
+其中，"W3MMU32YURN6XISK5YADI4QQXKRH5INK"是当前节点的押金合约地址。
+
 ### 挖矿状态查询
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"miningStatus", "params":[] }' http://127.0.0.1:6553
