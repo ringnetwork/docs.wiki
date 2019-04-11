@@ -30,19 +30,19 @@ To learn more, read our [introduction to Ring Network and TrustME-Hybrid Consens
 
 To get involved, read our [contributing docs](https://github.com/ringnetwork/doc/blob/master/CONTRIBUTING.md).
 
-To build and try out Grin, see the [Build Doc](https://github.com/ringnetwork/ringnetwork/blob/master/doc/build.md).
+To build and try out Ring Network, see the [Build Doc](https://github.com/ringnetwork/ringnetwork/blob/master/doc/build.md).
 
 ## Find us
 
 Come by the gitter chat channels and talk to us!
-* [Dev chat](https://gitter.im/ringnetwork_community/dev)
-* [General discussion chat](https://gitter.im/ringnetwork_community/Lobby)
-* [Support chat](https://gitter.im/ringnetwork_community/support)
+* [General discussion chat](https://gitter.im/rng-core/Lobby)
+* [Dev chat](https://gitter.im/rng-core/dev)
+* [Support chat](https://gitter.im/rng-core/support)
 
 Check out our website, forum, and the mailing list:
 * [Website](https://ringnetwork.org)
-* [Forum](https://forum.ringnetwork.org)
-* [Mailing list](https://launchpad.net/~ringnetwork)
+* Forum
+* Mailing list
 
 Follow us on Twitter:
 * [Ring Network Council account](https://twitter.com/ringnetwork)
