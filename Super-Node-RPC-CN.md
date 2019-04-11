@@ -135,6 +135,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"miningStatus", "params":[] }' h
 - totalPublishCoin：总发行量
 - depositRatio：当前抵押率
 - inflationRatio：年化通胀率
+
 注意：本地账本的当前轮次和当前稳定高度可能小于全网的实际值。
 
 
