@@ -138,6 +138,16 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"miningStatus", "params":[] }' h
 
 注意：本地账本的当前轮次和当前稳定高度可能小于全网的实际值。
 
+### 获取一个轮次的持续时间
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getDurationByRoundIndex", "params":[1530] }' http://127.0.0.1:6553
+```
+其中，参数为轮次号
+```
+{"jsonrpc":"2.0","result":278,"id":1}
+```
+结果中的数字以秒为单位。
+
 
 ## 其它
 
