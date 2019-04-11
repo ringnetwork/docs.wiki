@@ -2,6 +2,7 @@
 - **本文适用于Explorer和SuperNode。但出于安全考虑，SuperNode的RPC接口仅允许本地访问**
 - **请确认SuperNode程序是最新版，无需删除本地数据库**
   - [如何更新SuperNode程序？](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E6%9B%B4%E6%96%B0supernode%E7%A8%8B%E5%BA%8F)
+- **通过修改conf.js文件的rpcInterface和rpcPort，可以修改rpc接口的访问权限，默认允许127.0.0.1访问，默认端口6553**
 
 ### 查询当前地址
 ```
