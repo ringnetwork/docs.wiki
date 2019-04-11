@@ -37,12 +37,13 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"miningStatus", "params":[] }' h
 其中：
 - pow_count：挖矿成功的次数
 - coinbase：已获得的Coinbase总量，单位是note
-- balance：当前地址余额
-  - stable：已稳定的数量
-  - pending：未稳定的数量
-  - is_private：是否是隐私币
 - current_round：当前轮次值
 - max_mci：当前稳定高度
+- difficulty：当前难度值
+- totalMine：总挖矿量
+- totalPublishCoin：总发行量
+- depositRatio：当前抵押率
+- inflationRatio：年化通胀率
 注意：本地账本的当前轮次和当前稳定高度可能小于全网的实际值。
 
 ## 其它
