@@ -11,7 +11,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getinfo", "params":[] }' http:/
 ```
 其中：
 - last_mci：当前节点最大的mci
-- last_stable_mci：当前节点最新的稳定mci
+- last_stable_mci：当前节点最大的稳定单元mci
 - count_unhandled：当前节点待处理的单元数
 
 ### 查询当前地址
