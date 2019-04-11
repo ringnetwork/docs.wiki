@@ -88,6 +88,12 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getPeerList", "params":[] }' ht
 - incoming connections：所有连入本节点的节点
 - outgoing connections：本节点所有连出的节点
 
+### 查询地址是否有效
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"checkAddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3"] }' http://127.0.0.1:6553
+```
+其中，params指定要查询的地址。
+
 ### 创建押金合约
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[1000000] }' http://127.0.0.1:6553
@@ -119,11 +125,6 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"miningStatus", "params":[] }' h
 - inflationRatio：年化通胀率
 注意：本地账本的当前轮次和当前稳定高度可能小于全网的实际值。
 
-### 查询地址是否有效
-```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"checkAddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3"] }' http://127.0.0.1:6553
-```
-其中，params指定要查询的地址。
 
 ## 其它
 
