@@ -80,6 +80,13 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"getPeerList", "params":[] }' http://127.0.0.1:6553
 ```
+上面命令执行结果示例：
+```
+"incoming connections:[\"119.28.133.61:38974\",\"203.195.247.187:37524\",\"14.221.239.159:28531\"], outgoing connections:[\"ws://119.28.23.97:9193\",\"ws://119.28.14.51:9193\",\"ws://119.28.128.192:9193\"]
+```
+其中：
+- incoming connections：所有连入本节点的节点
+- outgoing connections：本节点所有连出的节点
 
 ### 挖矿状态查询
 ```
