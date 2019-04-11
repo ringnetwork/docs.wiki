@@ -9,11 +9,11 @@
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"getMyAddress", "params":[] }' http://127.0.0.1:6553
 ```
 
-### 获取任意地址的余额
+### 获取余额
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"getbalance", "params":["4T7YVRUWMVAJIBSWCP35C7OGCX33SAYO"] }' http://127.0.0.1:6553
 ```
-其中，params指定要查询的地址。此命令可以查询任意地址的余额，若指定为SuperNode地址，则查询SuperNode余额。
+其中，params指定要查询的地址。此命令可以只能查询当前supernode地址的余额。
 
 ### 交易
 ```
