@@ -38,11 +38,11 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ
 ```
 其中，params指定接收地址和转账金额。**注意，金额数量的单位是note**，1000000表示发送 1 RNG。
 
-### 获取交易
+### 获取交易列表
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":[] }' http://127.0.0.1:6553
 ```
-获取交易信息，上面命令执行结果示例：
+获取当前节点相关的交易信息，上面命令执行结果示例：
 ```
 [{"action":"sent","amount":17751564,"addressTo":"A3TEKUPJMRKNKJBO2NOKLGKONMFWLR7P","confirmations":1,"unit":"b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA=","fee":0,"time":"1554965692","level":72187,"mci":62847,"round_index":1503,"pow_type":3}]
 ```
@@ -58,6 +58,23 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":[] 
 - mci：单元mci
 - round_index:轮次号（普通单元为空）
 - pow_type:单元类型（普通单元为空），1：挖矿单元、2：TrustME单元、3：Coinbase单元
+传参示例：
+1. 根据地址查询所有相关交易信息
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":["JNA6YWLKFQG7PFF6F32KTXBUAHRAFSET"] }' http://127.0.0.1:6553
+``` 
+2. 获取当前钱包的所有相关交易信息
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{} }' http://127.0.0.1:6553
+```
+3. 获取大于一个mci的所有相关交易信息
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "since_mci":62800 } }' http://127.0.0.1:6553
+```
+4. 根据unit获取一笔交易信息
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "unit":"b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA="} }' http://127.0.0.1:6553
+```
 
 ### 获取peer list
 ```
