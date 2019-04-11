@@ -102,7 +102,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getPeerList", "params":[] }' ht
 ```
 其中：
 - incoming connections：所有连入本节点的节点
-- outgoing connections：本节点所有连出的节点
+- outgoing connections：本节点连出的所有节点
 
 
 
