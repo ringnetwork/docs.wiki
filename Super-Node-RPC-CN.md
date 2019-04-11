@@ -23,7 +23,26 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ
 ```
 其中，params指定接收地址和转账金额。**注意，金额数量的单位是note**，1000000表示发送 1 RNG。
 
-
+### 获取交易
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":[] }' http://127.0.0.1:6553
+```
+获取交易信息，上面命令执行结果示例：
+```
+[{"action":"sent","amount":17751564,"addressTo":"A3TEKUPJMRKNKJBO2NOKLGKONMFWLR7P","confirmations":1,"unit":"b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA=","fee":0,"time":"1554965692","level":72187,"mci":62847,"round_index":1503,"pow_type":3}]
+```
+返回所有相关交易信息的数组，每个交易的信息包括：
+- action：交易类型，包括sent、received、moved、invalid等
+- amount：金额
+- addressTo：接受地址
+- arrPayerAddresses：支付地址数组
+- confirmations：是否确认（稳定）
+- unit：单元id
+- fee：手续费
+- level：单元level
+- mci：单元mci
+- round_index:轮次号（普通单元为空）
+- pow_type:单元类型（普通单元为空），1：挖矿单元、2：TrustME单元、3：Coinbase单元
 
 ### 获取peer list
 ```
