@@ -56,8 +56,8 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":[] 
 - fee：手续费
 - level：单元level
 - mci：单元mci
-- round_index:轮次号（普通单元为空）
-- pow_type:单元类型（普通单元为空），1：挖矿单元、2：TrustME单元、3：Coinbase单元
+- round_index：轮次号（普通单元为空）
+- pow_type：单元类型（普通单元为空），1：挖矿单元、2：TrustME单元、3：Coinbase单元
 传参示例：
 1. 根据地址查询所有相关交易信息
 ```
