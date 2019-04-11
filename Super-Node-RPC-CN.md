@@ -32,7 +32,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getbalance", "params":["4T7YVRU
 - stable：当前地址中的可用余额
 - pending：当前地址中的未确认余额
 
-### 交易
+### 创建交易
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3", 1000000] }' http://127.0.0.1:6553
 ```
@@ -75,6 +75,22 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "unit":"b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA="} }' http://127.0.0.1:6553
 ```
+### 查询地址是否有效
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"checkAddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3"] }' http://127.0.0.1:6553
+```
+其中，params指定要查询的地址。
+
+### 查询当前节点的单元总数量
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getTotalNumOfUnits", "params":[] }' http://127.0.0.1:6553
+```
+
+### 查询单元的详细信息
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getUnitInfo", "params":["b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA="] }' http://127.0.0.1:6553
+```
+其中，params指定要查询的unit。
 
 ### 获取peer list
 ```
@@ -88,11 +104,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getPeerList", "params":[] }' ht
 - incoming connections：所有连入本节点的节点
 - outgoing connections：本节点所有连出的节点
 
-### 查询地址是否有效
-```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"checkAddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3"] }' http://127.0.0.1:6553
-```
-其中，params指定要查询的地址。
+
 
 ### 创建押金合约
 ```
