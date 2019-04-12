@@ -38,7 +38,7 @@ npm -v
 
 **推荐安装cnpm**，替代npm，加快后续部署，cnpm安装命令：
 ```
-npm install -g cnpm --registry=https://registry.npm.taobao.org
+sudo npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
 
 ### 安装 git
