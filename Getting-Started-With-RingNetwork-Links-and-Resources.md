@@ -6,6 +6,7 @@
 ## More In-Depth Information
 
 * [Introduction to TrustME-Hybrid](https://github.com/ringnetwork/docs/blob/master/TrustME_Hybrid_Consensus_CN.md)
+* [Design Discussions](Design-discussions)
 
 ## Support
 
