@@ -12,8 +12,7 @@
 
 (Be respectful)
 
-* [Gitter Support Channel](https://gitter.im/ringnetwork_community/support) - Please use this channel only for help with technical issues. Lobby and Dev channels are for general discussion and development.
-* [Technical Support Forum](https://ringnetwork.org/c/support)
+* [Gitter Support Channel](https://gitter.im/rng-core/support) - Please use this channel only for help with technical issues. [Lobby](https://gitter.im/rng-core/lobby) and [Dev](https://gitter.im/rng-core/dev) channels are for general discussion and development.
 
 ## Explorers, Alternate Miners, Alternate Wallets, Pools, Exchanges, and more:
 
