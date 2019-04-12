@@ -24,7 +24,7 @@ Ring Network dual-token model combines both ordinary token and privacy token in 
    * Cross-Chain:
 Ring Network will implement IBC (Inter-Blockchain Communication) protocol and cryptographic cross-chain Atom Exchange Protocol to break the barrier between different systems and integrate functions and resources of them. Side-chain technologies will be supported to build Layer Two.
 
-To learn more, read our [introduction to Ring Network and TrustME-Hybrid Consensus](https://github.com/ringnetwork/doc/blob/master/doc/intro.md) or check out the [FAQ](https://github.com/ringnetwork/docs/wiki/FAQ).
+To learn more, read our [introduction to Ring Network and TrustME-Hybrid Consensus](https://github.com/ringnetwork/docs/blob/master/TrustME_Hybrid_Consensus_CN.md) or check out the [FAQ](https://github.com/ringnetwork/docs/wiki/FAQ).
 
 ## Contributing
 
