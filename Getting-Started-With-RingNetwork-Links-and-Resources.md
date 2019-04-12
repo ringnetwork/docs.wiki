@@ -6,7 +6,7 @@
 ## More In-Depth Information
 
 * [Wallet User Guide](wallet-user-guide)
-* [Introduction to TrustME-Hybrid](https://github.com/ringnetwork/doc/blob/master/intro.md)
+* [Introduction to TrustME-Hybrid](https://github.com/ringnetwork/docs/blob/master/TrustME_Hybrid_Consensus_CN.md)
 
 ## Support
 
