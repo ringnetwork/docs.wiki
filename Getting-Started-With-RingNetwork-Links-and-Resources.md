@@ -1,9 +1,5 @@
 ## Grin Starter Guides
 
-* [How to run a Ring Network node](how-to-run-a-ringnetwork-node)
-* [How to use the Ring Network wallet](how-to-use-the-ringnetwork-wallet)
-* [How to mine RNG (Beta2 CN)](How-to-mine-RNG-Beta2-CN)
-
 * [[How to Mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2-CN]]
 * [[How to Run A RNG Explorer (Beta2 CN)|How-to-run-a-RNG-Explorer-Beta2-CN]]
 
