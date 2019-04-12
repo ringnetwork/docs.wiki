@@ -1,5 +1,5 @@
 **Table of Contents**
-- [Hardware Configuration](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E7%A1%AC%E4%BB%B6%E9%85%8D%E7%BD%AE)
+- [Hardware Requirements](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN#%E7%A1%AC%E4%BB%B6%E9%85%8D%E7%BD%AE)
 - [Environment Configuration](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
   - [Linux](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#linuxubuntu-1804)
   - [MacOS](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#macos)
@@ -36,7 +36,7 @@ node -v
 npm -v
 ```
 
-**Recommended to install cnpm**, replace npm, speed up subsequent deployment, cnpm installation command:
+**It is recommended to install cnpm**, which replaces npm, as it will speed up subsequent deployments. Install it with the following command:
 ```
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
@@ -53,14 +53,14 @@ sudo apt-get install sqlite3
 ```
 sudo npm install pm2 -g
 ```
-After the installation is complete, enter the following command to check if the installation is successful:
+After the installation is complete, enter the following command to check if the installation was successful:
 ```
 pm2 --version
 ```
 
 ## MacOS
 ### Install Node.js
-Download the official Mac installation package:[node-v8.15.1.pkg](https://nodejs.org/download/release/v8.15.1/node-v8.15.1.pkg)
+Download the official Mac installation package: [node-v8.15.1.pkg](https://nodejs.org/download/release/v8.15.1/node-v8.15.1.pkg)
 
 After the installation is complete, enter the following command in the terminal to check the installation results:
 ```
@@ -70,16 +70,16 @@ node -v
 npm -v
 ```
 
-**Recommended to install cnpm**, replace npm, speed up subsequent deployment, cnpm installation command:
+**It is recommended to install cnpm**, which replaces npm, as it will speed up subsequent deployments. Install it with the following command:
 ```
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
 
 ### Install git
-The system usualy comes with git and does not need to be installed. However, if the git command cannot be executed, please follow the system prompts to complete the installation.
+The system usually comes bundled with git and does not need to be installed. However, if the git command cannot be executed, please follow the system prompts to complete the installation.
 
 ### Install sqlite
-Again, the system comes bundled with it, and does not need to be installed.
+Again, the system comes bundled with it, and should not need to be installed.
 
 ### Install pm2
 Execute the following command in the terminal:
@@ -91,7 +91,7 @@ sudo npm install pm2 -g
 ### Install Node.js
 Download the official Windows installation package: [node-v8.15.1-x64.msi](https://nodejs.org/download/release/v8.15.1/node-v8.15.1-x64.msi)
 
-**Recommended to install cnpm**, replace npm, speed up subsequent deployment, cnpm installation command:
+**It is recommended to install cnpm**, which replaces npm, as it will speed up subsequent deployments. Install it with the following command:
 ```
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
@@ -99,8 +99,8 @@ npm install -g cnpm --registry=https://registry.npm.taobao.org
 ### Install git
 Download the official Windows installation package: [Git](https://git-scm.com/download/win)
 
-### Install Compilation Tools`
-Open PowerShell as an administrator and execute the following command:
+### Install Compilation Tools
+Open a PowerShell terminal as an administrator and execute the following command:
 ```
 cnpm install --global --production windows-build-tools
 ```
@@ -120,7 +120,7 @@ Add the following variable, and then add Python2.7 to the PATH variable:
 ### Install sqlite
 Visit the sqlite website: [www.sqlite.org/download.html](https://www.sqlite.org/download.html)
 
-Download the two zipped packages: [sqlite-dll](https://www.sqlite.org/2019/sqlite-dll-win32-x86-3270200.zip) [sqlite-tool](https://www.sqlite.org/2019/sqlite-tools-win32-x86-3270200.zip)
+Download the two zipped packages: [sqlite-dll](https://www.sqlite.org/2019/sqlite-dll-win32-x86-3270200.zip) and [sqlite-tool](https://www.sqlite.org/2019/sqlite-tools-win32-x86-3270200.zip)
 
 Extract the two packages, as an administrator, into the "C:\WINDOWS\system32" folder.
 
@@ -133,8 +133,8 @@ cnpm install pm2 -g
 ---
 
 # SuperNode Deployment
-The following deployments and configurations are platform independent and the same across operating systems. Windows systems can execute the commands in "Git Bash".
-## 下载SuperNode程序
+The following deployments and configurations are platform independent and the same across operating systems. Windows systems can execute the commands in "git bash".
+## Download the SuperNode program
 [https://github.com/trustnote/trustnote-pow-supernode](https://github.com/trustnote/trustnote-pow-supernode)
 
 ```
@@ -142,18 +142,18 @@ git clone https://github.com/trustnote/trustnote-pow-supernode.git
 ```
 
 ## Install the wallet
-The purpose of installing the wallet is to assign the deposit security address and Coinbase address to the wallet address, so as to facilitate the observation of mining revenue and ensure the safety of SuperNode funds.
+The purpose of installing the wallet is to associate the deposit security and Coinbase addresses with the wallet address. This will facilitate the observation of mining revenue, and ensure the safety of SuperNode's funds.
 1. Download the wallet at [https://github.com/trustnote/trustnote-pow-wallet/releases](https://github.com/trustnote/trustnote-pow-wallet/releases)
-   - Currently only Windows Wallet is available. **Note: When the wallet is first launched, please select the full account mode (the first item, "Download the complete ledger"), otherwise it will not be able to trade**
+   - For now the wallet is only available for Windows. **Note: When the wallet is first launched, make sure to select the full account mode so it downloads the complete ledger, otherwise it will not be able to trade.**
 2. Follow the wallet prompts, save your mnemonic seed, as well as take note of your *device address* and *wallet address*
    - Where to find your Device Address: Go to the wallet main page -> Click "wallet" in the lower-right corner -> Click on the upper-right corner of the wallet page to enter the "Settings" page -> then you will find your device address.
 
 ## Changing the SuperNode configuration file
-1. Enter the SuperNode directory.
+1. Enter the SuperNode directory:
 ```
 cd ./trustnote-pow-supernode
 ```
-2. Edit conf.js
+2. Edit conf.js using your preferred editor.
    - Set your IP address and port to let other nodes discover you:
 ```
 Exports.port = 9193;//your local open port
@@ -244,7 +244,8 @@ console.log('finished witness conf');
 ```
 
 ## Install dependencies
-**Recommended to install dependencies with domestic images**:
+
+**It is recommended to install the dependencies with domestic images**:
 ```
 Cnpm install
 ```
@@ -256,39 +257,40 @@ It takes about 5 to 20 minutes to use npm, depending on the network.
 
 ---
 
-#Start SuperNode
+##Start SuperNode
+
 Start SuperNode with pm2 and run it in the background:
 ```
-# ./trustnote_pow_supernode
+./trustnote_pow_supernode
 
 Pm2 start start.js --name supernode
 ```
-After the startup is successful, check the running log. (For more on how to use pm2, see [quick-start](https://pm2.io/doc/en/runtime/quick-start/))
+After the startup is successful, check the running log. (For more on how to use pm2, see their [quick-start](https://pm2.io/doc/en/runtime/quick-start/) guide)
 ```
 Pm2 logs supernode
 ```
 
-You can see the SuperNote address in the log, such as:
+You can see the SuperNode address in the log, such as:
 ```
 ...
 Wed Apr 03 2019 16:00:35 GMT+0800 (CST): To release the terminal, type Ctrl-Z, then 'bg'
 Wed Apr 03 2019 16:00:35 GMT+0800 (CST): my address: FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY
 ...
 ```
-In the log, FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY is the SuperNode address. The SuperNode address can receive a token for creating a deposit contract.
+In the log, FAXUS4CYZNXE4EQDFOGOXT33IGHBX3SY is the SuperNode address. The SuperNode address can receive tokens for creating a deposit contract.
 
-Enter your "public network IP / URL: port" in the browser, if you can display information, such as "Upgrade Required", the network communication is normal.
+Enter your "public network IP / URL: port" in the browser. If you can see information such as "Upgrade Required" then network communication is working.
 
 ---
 
-#Apply for test coins
+## Apply for test coins
 1. Add WeChat: “RNG Privacy Coin Angel” and apply to join the mining discussion group.
 2. After joining the mining group, send your SuperNode address and myUrl to receive the test currency.
 3. Follow the next steps to create a deposit contract to enable mining.
 
 ---
 
-#Create a deposit contract
+## Create a deposit contract
 1. Bill the SuperNode address and wait for the SuperNode to receive the token (about 10 seconds).
 2. Keep the SuperNode running, open a new terminal locally on the SuperNode or create a new SSH connection to the SuperNode, and then execute the following command in the new terminal:
 ```
@@ -302,7 +304,7 @@ If the deposit contract is created successfully, it will return the following fo
 ```
 Among them, "W3MMU32YURN6XISK5YADI4QQXKRH5INK" is the deposit contract address of the SuperNode.
 
-After the deposit contract is successfully created, SuperNode will start the mining process after the balance of the book is over. The prompt information and meaning are as follows:
+After the deposit contract is successfully created, the SuperNode will start the mining process after the balance of the book is over. The prompt information and meaning are as follows:
 - Start Mining -- Mining has started
 - Mining Success -- Successful mining
 - Coinbase Reward -- Get mining rewards
