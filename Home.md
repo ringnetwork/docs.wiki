@@ -5,30 +5,30 @@
 
 # Ring Network
 
-Ring Network is an in-progress implementation of the DAG-based Ledger system. You can find some introductions here. Many characteristics of Ring Network are still undefined. 
+Ring Network is an in-progress implementation of a unique DAG-based ledger system. You can find some introductions and documentation here. However, many characteristics of Ring Network are still undefined. 
 
 Here's an overview:
 
    * Directed-Acyclic-Graph:
-The separation of powers between entry and attestation allows a node being able to write transactions into the ledger directly without blocking. A well-designed incentive system built upon consensus mechanism will reduce the willingness of attestors to behave “evil” in a large extent.
+The separation of powers between entry and attestation allows a node to be able to write transactions to the ledger directly, without blocking. A well-designed incentive system built into the consensus mechanism will reduce the willingness of attestors to misbehave.
 
    * Scalability:
-Benefited from the DAG technology, the Ring Network avoids the block size limitation and provides a verifiable general-purpose scripting system which can be used to extend its functionality at Layer Two.
+Harnessing the power of DAG technology allows Ring Network to avoid block size limitations while providing a verifiable general-purpose scripting system that can be used to add extended functionality at Layer 2.
 
    * Hybrid Consensus:
-The integration of Free Unit-Reference, Proof of Work (PoW), Delegate Proof of Stake (PoS) and Tendermint Byzantine Agreement will make sure decentralization and incentivized token economy never stop. Transactions are finalized immediately after being attested without rollback.
+The integration of Free Unit-Reference, Proof-of-Work (PoW), Delegated Proof-of-Stake (dPoS) and Tendermint Byzantine Agreements work to ensure proper decentralization so the incentivized token economy never stops. Transactions are finalized immediately after being attested, and immune to censorship.
 
    * Privacy:
-Ring Network dual-token model combines both ordinary token and privacy token in Layer One and will provide extended functionality and improve transaction security. Privacy token is based on homomorphic encryption, confidential transaction, Conjoin, Cut-Through etc. Users can also issue ordinary token and privacy token.
+Ring Network's dual-token model combines both utility and privacy tokens in Layer 1, and will provide extended functionality to improve transaction security. Privacy tokens are based on homomorphic encryption, Confidential Transactions, Conjoin, Cut-Through, etc. Users can also issue their own tokens, either with or without privacy features.
 
    * Cross-Chain:
-Ring Network will implement IBC (Inter-Blockchain Communication) protocol and cryptographic cross-chain Atom Exchange Protocol to break the barrier between different systems and integrate functions and resources of them. Side-chain technologies will be supported to build Layer Two.
+Ring Network will implement an IBC (Inter-Blockchain Communication) protocol and cryptographic cross-chain Atomic Exchange Protocol to break the barriers between different systems as to integrate the functions and resources among them. Side-chain technologies will be supported to build into Layer 2.
 
 To learn more, read our [introduction to Ring Network and TrustME-Hybrid Consensus](https://github.com/ringnetwork/docs/blob/master/TrustME_Hybrid_Consensus_CN.md) or check out the [FAQ](https://github.com/ringnetwork/docs/wiki/FAQ).
 
 ## Contributing
 
-To get involved, read our [contributing docs](https://github.com/ringnetwork/doc/blob/master/CONTRIBUTING.md).
+To get involved, read our [contributor documentation](https://github.com/ringnetwork/doc/blob/master/CONTRIBUTING.md).
 
 To build and try out Ring Network, see the [Build Doc](https://github.com/ringnetwork/ringnetwork/blob/master/doc/build.md).
 
@@ -45,6 +45,6 @@ Check out our website, forum, and the mailing list:
 * Mailing list
 
 Follow us on Twitter:
-* [Ring Network Council account](https://twitter.com/ringnetwork)
+* [Ring Network Council account](https://twitter.com/ringnetworkorg)
 
 
