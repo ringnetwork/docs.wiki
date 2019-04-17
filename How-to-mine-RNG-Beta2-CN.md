@@ -131,15 +131,15 @@ cnpm install pm2 -g
 # SuperNode部署
 以下部署和配置不区分操作系统。Windows系统可在“Git Bash”中执行命令。
 ## 下载SuperNode程序
-[https://github.com/trustnote/trustnote-pow-supernode](https://github.com/trustnote/trustnote-pow-supernode)
+[https://github.com/ringnetwork/rng-supernode](https://github.com/ringnetwork/rng-supernode)
 
 ```
-git clone https://github.com/trustnote/trustnote-pow-supernode.git
+git clone https://github.com/ringnetwork/rng-supernode.git
 ```
 
 ## 安装钱包
 安装钱包的目的可以将押金安全地址和Coinbase地址指定到钱包地址，方便观察挖矿收益，同时确保SuperNode资金安全。
-1. 访问 [https://github.com/trustnote/trustnote-pow-wallet/releases](https://github.com/trustnote/trustnote-pow-wallet/releases)，下载钱包
+1. 访问 [https://github.com/ringnetwork/rng-wallet/releases](https://github.com/ringnetwork/rng-wallet/releases)，下载钱包
    - 目前仅提供Windows钱包。**注意：钱包首次启动时，请选择全账本模式(第一项，"下载完整的账本")，否则无法交易**
 2. 按照钱包提示操作，保存助记词，记录*设备地址*和*钱包地址*
    - 设备地址获取方法：进入钱包主页面 -> 点击右下角的“钱包” -> 点击钱包页面右上角，进入“设置”页面 -> 在“设置”页面中可获得设备地址
@@ -147,7 +147,7 @@ git clone https://github.com/trustnote/trustnote-pow-supernode.git
 ## 更改SuperNode配置文件
 1. 进入SuperNode目录
 ```
-cd ./trustnote-pow-supernode
+cd ./rng-supernode
 ```
 2. 编辑conf.js
    - 设置你的IP地址和端口，让其它节点发现你：
