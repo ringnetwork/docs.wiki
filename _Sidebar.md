@@ -4,6 +4,7 @@
     - [[How to Mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2-CN]]
     - [[How to Run A RNG Explorer (Beta2 CN)|How-to-run-a-RNG-Explorer-Beta2-CN]]
 - User Documentation
+    - [[Super Node RPC | Super-Node-RPC-EN]]
     - [[Super Node RPC (CN) | Super-Node-RPC-CN]]
 - [[Design Discussions|Design-discussions]]
 - [[FAQ|FAQ]]
