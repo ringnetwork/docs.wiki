@@ -155,7 +155,13 @@ cd ./rng-supernode
 exports.port = 9193;//你的本地开放端口
 exports.myUrl = 'ws://IP or URL: xxxx';//你的公网IP或URL:你的公网端口
 ```
-   - 将*设备地址*赋值到*exports.safe_device_address*：
+   - 设置初始peer（可以在[http://explorer-beta2.ringnetwork.org:8000/](http://explorer-beta2.ringnetwork.org:8000/)找到在线的peer列表）
+```
+exports.initial_peers = [
+    "ws://119.28.44.246:9193",
+];
+```
+   - 将钱包的*设备地址*赋值到*exports.safe_device_address*：
 ```
 exports.safe_device_address = "你的设备地址";
 ```
