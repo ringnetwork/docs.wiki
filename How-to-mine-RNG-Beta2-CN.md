@@ -175,7 +175,7 @@ exports.safe_address = "你的App钱包地址";
 ```
 exports.coinbase_address = "你的钱包地址";//可以与safe_address不同
 ```
-   - **注意：设备地址前后都要加双引号**
+   **注意：设备地址前后都要加双引号**
 
 3. 确认修改结果
 ```
