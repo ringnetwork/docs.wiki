@@ -1,4 +1,4 @@
-## Grin Starter Guides
+## Ring Network Starter Guides
 
 * [[How to Mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2-CN]]
 * [[How to Run A RNG Explorer (Beta2 CN)|How-to-run-a-RNG-Explorer-Beta2-CN]]
