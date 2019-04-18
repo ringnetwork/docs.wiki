@@ -3,7 +3,7 @@
 
 ### Get current node information
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"getinfo", "params":[] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getInfo", "params":[] }' http://127.0.0.1:6553
 ```
 Example output from the command above:
 ```
@@ -21,7 +21,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getMyAddress", "params":[] }' h
 
 ### Query current balance
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"getbalance", "params":["4T7YVRUWMVAJIBSWCP35C7OGCX33SAYO"] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getBalance", "params":["4T7YVRUWMVAJIBSWCP35C7OGCX33SAYO"] }' http://127.0.0.1:6553
 ```
 In the command above, *params* specifies the address to be queried. This command can only query the balance of a current Supernode address.
 
@@ -38,14 +38,14 @@ Which contains the following:
 
 ### Creating a transaction
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3", 1000000] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendToAddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3", 1000000] }' http://127.0.0.1:6553
 ```
 Where *params* specifies the receiving address and the transfer amount in RADs. 
 
 
 ### Query transaction history
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":[] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":[] }' http://127.0.0.1:6553
 ```
 Returns historical transaction information related to the current node. Here is an example of some of the output:
 ```
