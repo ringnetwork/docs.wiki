@@ -3,7 +3,7 @@
 
 ### 获取当前节点信息
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"getinfo", "params":[] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getInfo", "params":[] }' http://127.0.0.1:6553
 ```
 上面命令执行结果示例：
 ```
@@ -21,7 +21,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getMyAddress", "params":[] }' h
 
 ### 获取余额
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"getbalance", "params":["4T7YVRUWMVAJIBSWCP35C7OGCX33SAYO"] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getBalance", "params":["4T7YVRUWMVAJIBSWCP35C7OGCX33SAYO"] }' http://127.0.0.1:6553
 ```
 其中，params指定要查询的地址。此命令可以只能查询当前supernode地址的余额。
 上面命令执行结果示例：
@@ -34,13 +34,13 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getbalance", "params":["4T7YVRU
 
 ### 创建交易
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3", 1000000] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendToAddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3", 1000000] }' http://127.0.0.1:6553
 ```
 其中，params指定接收地址和转账金额。**注意，金额数量的单位是note**，1000000表示发送 1 RNG。
 
 ### 获取交易列表
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":[] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":[] }' http://127.0.0.1:6553
 ```
 获取当前节点相关的交易信息，上面命令执行结果示例：
 ```
@@ -61,19 +61,19 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":[] 
 传参示例：
 1. 根据地址查询所有相关交易信息
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":["JNA6YWLKFQG7PFF6F32KTXBUAHRAFSET"] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":["JNA6YWLKFQG7PFF6F32KTXBUAHRAFSET"] }' http://127.0.0.1:6553
 ``` 
 2. 获取当前钱包的所有相关交易信息
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{} }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":{} }' http://127.0.0.1:6553
 ```
 3. 获取大于一个mci的所有相关交易信息
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "since_mci":62800 } }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":{ "since_mci":62800 } }' http://127.0.0.1:6553
 ```
 4. 根据unit获取一笔交易信息
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "unit":"b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA="} }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":{ "unit":"b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA="} }' http://127.0.0.1:6553
 ```
 ### 查询地址是否有效
 ```
