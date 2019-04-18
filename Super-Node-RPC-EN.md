@@ -66,19 +66,19 @@ Returns an array of all relevant transaction information, each of which includes
 Example of passing parameters:
 1. Returns all relevant transaction information for a particular address:
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":["JNA6YWLKFQG7PFF6F32KTXBUAHRAFSET"] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":["JNA6YWLKFQG7PFF6F32KTXBUAHRAFSET"] }' http://127.0.0.1:6553
 ```
 2. Returns all relevant transaction information for the entire wallet:
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{} }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":{} }' http://127.0.0.1:6553
 ```
 3. Returns any transactions occurring after the specified MCI:
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "since_mci":62800 } }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":{ "since_mci":62800 } }' http://127.0.0.1:6553
 ```
 4. Gets the transaction information of a particular unit:
 ```
-curl --data '{"jsonrpc":"2.0", "id":1, "method":"listtransactions", "params":{ "unit":"b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA="} }' http://127.0. 0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"listTransactions", "params":{ "unit":"b18RhLdpfR6ZFDtmcnmP96Dbyjmw8zJeds9U1zdg4BA="} }' http://127.0. 0.1:6553
 ```
 ### Checking address validity
 ```
