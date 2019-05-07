@@ -263,7 +263,7 @@ npm install
 # 启动SuperNode
 利用pm2启动SuperNode，使其在后台运行：
 ```
-# ./trustnote_pow_supernode
+# ./rng_supernode
 
 pm2 start start.js --name supernode
 ```
@@ -320,15 +320,15 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[
 ## 数据存储目录
 Linux: 
 ```
-~/.config/trustnote-pow-supernode/
+~/.config/rng-supernode/
 ```
 MacOS:
 ```
-~/Library/Application Support/trustnote-pow-supernode/
+~/Library/Application Support/rng-supernode/
 ```
 Windows: 
 ```
-%LOCALAPPDATA%\trustnote-pow-supernode
+%LOCALAPPDATA%\rng-supernode
 ```
 
 Super Node数据文件:
