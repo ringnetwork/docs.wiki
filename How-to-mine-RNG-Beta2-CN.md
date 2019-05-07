@@ -339,15 +339,15 @@ Super Node数据文件:
 ## 钱包App数据目录
 Linux: 
 ```
-~/.config/trustnote-wallet-beta2/
+~/.config/rng-wallet-beta2/
 ```
 MacOS:
 ```
-~/Library/Application Support/trustnote-wallet-beta2/
+~/Library/Application Support/rng-wallet-beta2/
 ```
 Windows:
 ```
-%LOCALAPPDATA%\trustnote-wallet-beta2
+%LOCALAPPDATA%\rng-wallet-beta2
 ```
 
 ## 更新SuperNode程序
