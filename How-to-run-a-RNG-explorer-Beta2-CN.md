@@ -4,22 +4,22 @@ Ring Network Explorer所需的运行环境与SuperNode相同，参见[Super Node
 # 部署
 Ring Network Explorer部署与[SuperNode部署](https://github.com/ringnetwork/docs/wiki/How-to-mine-RNG-Beta2-CN/#supernode%E9%83%A8%E7%BD%B2)相似，主要区别是Explorer的git仓库与Super Node不同，并且启动脚本不同。
 
-[https://github.com/trustnote/trustnote-pow-explorer](https://github.com/trustnote/trustnote-pow-explorer)
+[https://github.com/ringnetwork/rng-explorer](https://github.com/ringnetwork/rng-explorer)
 - git clone 
 
 以下部署和配置不区分操作系统。Windows系统可在“Git Bash”中执行命令。
 
 ## 下载SuperNode程序
-[https://github.com/trustnote/trustnote-pow-explorer](https://github.com/trustnote/trustnote-pow-explorer)
+[https://github.com/ringnetwork/rng-explorer](https://github.com/ringnetwork/rng-explorer)
 
 ```
-git clone https://github.com/trustnote/trustnote-pow-explorer.git
+git clone https://github.com/ringnetwork/rng-explorer.git
 ```
 
 ## 更改Explorer配置文件
 1. 进入Explorer目录
 ```
-cd ./trustnote-pow-explorer
+cd ./rng-explorer
 ```
 2. 编辑conf.js
    - 设置你的Explorer端口：
