@@ -297,6 +297,8 @@ If you can see the mining reward in the wallet, the SuperNode node is deployed n
 ---
 
 # SuperNode Management & Maintenance
+## [Beta2 Explorer](http://explorer-beta2.ringnetwork.org:8000/)
+
 ## Data Storage Directory Locations
 Linux:
 ```
