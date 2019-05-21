@@ -360,4 +360,4 @@ Mon Apr 08 2019 16:43:09 GMT+0800 (CST): 13 incoming connections,
 ```
 
 ## RPC interface
-For more information on SuperNode management and maintenance, see [[Super Node RPC | Super-Node-RPC]].
+For more information on SuperNode management and maintenance, see [[Super Node RPC | Super-Node-RPC-EN]].
