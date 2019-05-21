@@ -13,8 +13,8 @@
 ---
 
 # Hardware Configuration
-* Recommended configuration: 4 core CPU, 8GB RAM, 200GB storage, public IP or URL (optional)
-* Minimum configuration: 2 core CPU, 2GB RAM, 100GB diskspace, public IP or URL (optional)
+* Recommended: 4 core CPU, 8GB RAM, 200GB storage, public IP or URL (optional)
+* Minimum: 2 core CPU, 2GB RAM, 100GB diskspace, public IP or URL (optional)
 
 ---
 
