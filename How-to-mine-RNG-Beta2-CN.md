@@ -13,8 +13,8 @@
 ---
 
 # 硬件配置
-* 推荐配置：4核8G，200G硬盘，公网IP或URL
-* 最低配置：2核2G，100G硬盘，公网IP或URL
+* 推荐配置：4核8G，200G硬盘，公网IP或URL(可选)
+* 最低配置：2核2G，100G硬盘，公网IP或URL(可选)
 
 ---
 
@@ -91,7 +91,7 @@ sudo npm install pm2 -g
 ### 安装Node.js
 下载官方Windows安装包：[node-v8.15.1-x64.msi](https://nodejs.org/download/release/v8.15.1/node-v8.15.1-x64.msi)
 
-**推荐安装cnpm**，替代npm，加快后续部署，cnpm安装命令：
+**对于中国大陆用户，推荐安装cnpm**，替代npm，加快后续部署，cnpm安装命令：
 ```
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 ```
@@ -150,28 +150,22 @@ git clone https://github.com/ringnetwork/rng-supernode.git
 cd ./rng-supernode
 ```
 2. 编辑conf.js
-   - 设置你的IP地址和端口，让其它节点发现你：
+   - 设置你的URL和端口，让其它节点发现你：
 ```
 exports.port = 9193;//你的本地开放端口
 exports.myUrl = 'ws://IP or URL: xxxx';//你的公网IP或URL:你的公网端口
 ```
-   - 设置初始peer（可以在[http://explorer-beta2.ringnetwork.org:8000/](http://explorer-beta2.ringnetwork.org:8000/)找到在线的peer列表）：
-```
-exports.initial_peers = [
-    "ws://119.28.44.246:9193",
-];
-```
-   **注意：initial_peers不能与myUrl相同。**
+   **注意：initial_peers不能与myUrl相同。如果有公网URL，需确认myUrl填写正确**
 
-   - 将钱包的*设备地址*赋值到*exports.safe_device_address*：
+   - (可选)将钱包的*设备地址*赋值到*exports.safe_device_address*：
 ```
 exports.safe_device_address = "你的设备地址";
 ```
-   - 将*钱包地址*赋值到*exports.safe_address*：
+   - (可选)将*钱包地址*赋值到*exports.safe_address*：
 ```
 exports.safe_address = "你的App钱包地址";
 ```
-   - 将*钱包地址*赋值到*exports.coinbase_address*：
+   - (可选)将*钱包地址*赋值到*exports.coinbase_address*：
 ```
 exports.coinbase_address = "你的钱包地址";//可以与safe_address不同
 ```
