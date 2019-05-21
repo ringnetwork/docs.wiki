@@ -1,6 +1,7 @@
 **Basics**
 - [[Home]]
 - [[Getting Started|Getting-Started-with-Ring-Network-Links-and-Resources]]
+    - [[How to Mine RNG (Beta2)|How-to-mine-RNG-Beta2-EN]]
     - [[How to Mine RNG (Beta2 CN)|How-to-mine-RNG-Beta2-CN]]
     - [[How to Run A RNG Explorer (Beta2 CN)|How-to-run-a-RNG-Explorer-Beta2-CN]]
 - User Documentation
