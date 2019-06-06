@@ -20,6 +20,11 @@
 
 # Environment Configuration
 ## Linux(Ubuntu 18.04)
+### Install prerequisite packages
+Open a terminal session and execute the following command:
+```
+sudo apt install curl make g++
+```
 ### Installing Node.js
 Open a terminal session and execute the following commands:
 ```
@@ -141,26 +146,26 @@ cd ./rng-supernode
 2. Edit conf.js using your preferred editor.
    - Set your IP address and port to let other nodes discover you:
 ```
-Exports.port = xxxx;//your local open port
+exports.port = xxxx;//your local open port
 exports.myUrl = 'ws://IP or URL: xxxx';//your public IP or URL: your public network port
 ```
    - (optional) Assign *device address* to *exports.safe_device_address*:
 ```
-Exports.safe_device_address = "your device address";
+exports.safe_device_address = "your device address";
 ```
    - (optional) Assign *wallet address* to *exports.safe_address*:
 ```
-Exports.safe_address = "Your App Wallet Address";
+exports.safe_address = "Your App Wallet Address";
 ```
    - (optional) Assign *wallet address* to *exports.coinbase_address*:
 ```
-Exports.coinbase_address = "your wallet address"; / / can be different from safe_address
+exports.coinbase_address = "your wallet address"; / / can be different from safe_address
 ```
    - **Note: Double quotes must be added before and after the device address**
 
 3. Confirm the result of the modification
 ```
-Cat ./conf.js
+cat ./conf.js
 ```
 
 Example of a modified conf.js:
@@ -210,9 +215,9 @@ exports.deviceName = 'Supernode';
 exports.permanent_pairing_secret = 'randomstring';
 
 // change the address to your own
-Exports.safe_address = "VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV"; //Your wallet address
-Exports.safe_device_address = "0RSXLDX5GVTK73KXXAK4LSJWWVB72EI52"; //Your device address, found in wallet settings
-Exports.coinbase_address = "VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV"; //Your wallet address can be different from safe_address
+exports.safe_address = "VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV"; //Your wallet address
+exports.safe_device_address = "0RSXLDX5GVTK73KXXAK4LSJWWVB72EI52"; //Your device address, found in wallet settings
+exports.coinbase_address = "VWQ3WFTSUSVODREJASHZSHGWIZRUP6GV"; //Your wallet address can be different from safe_address
 
 
 exports.bSingleAddress = true;
@@ -239,12 +244,10 @@ It takes about several minutes depending on the network.
 
 ---
 
-##Start SuperNode
+## Start SuperNode
 
 Start SuperNode with pm2 and run it in the background:
 ```
-# ./rng_supernode
-
 pm2 start start.js --name supernode
 ```
 After the startup is successful, check the running log. (For more on how to use pm2, see their [quick-start](https://pm2.io/doc/en/runtime/quick-start/) guide)
@@ -276,7 +279,7 @@ Enter your "public network IP / URL: port" in the browser. If you can see inform
 1. Bill the SuperNode address and wait for the SuperNode to receive the token (about 10 seconds).
 2. Keep the SuperNode running, open a new terminal locally on the SuperNode or create a new SSH connection to the SuperNode, and then execute the following command in the new terminal:
 ```
-Curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[1000000] }' http://127.0.0.1:6553
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"createMinerAddress", "params":[1000000] }' http://127.0.0.1:6553
 ```
 Among them, 1000000 is the amount of the deposit contract, the value cannot be 0, and cannot be greater than the amount of money to the SuperNode address.
 
